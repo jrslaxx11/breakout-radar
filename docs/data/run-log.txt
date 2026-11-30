@@ -1,13 +1,14 @@
-2026-11-27 23:29:30,768 INFO radar.prices: precios: 4756 de 4758 tickers
-2026-11-27 23:29:31,200 WARNING radar.prices: cotizaciones por lotes no disponibles (HTTP Error 401: ); se usan los metadatos del gráfico
-2026-11-27 23:29:43,465 INFO radar.prices: cotizaciones por gráfico: 1022 de 1022
-2026-11-27 23:29:43,775 INFO radar.pipeline: última sesión: 1022 valores sin ella en la serie diaria, 1022 cotizaciones, 967 completados
-2026-11-27 23:29:46,943 INFO radar.prices: última sesión: 55 valores atrasados, 0 completados, 55 siguen atrasados
-2026-11-27 23:29:46,969 INFO radar.pipeline: última barra por mercado: AS 2026-11-27 (57/57); AX 2026-11-27 (155/155); BR 2026-11-27 (2/2); CO 2026-11-27 (48/48); DE 2026-11-27 (67/68); HE 2026-11-27 (42/42); HK 2026-11-27 (157/157); KQ 2026-11-27 (35/35); KS 2026-11-27 (118/118); L 2026-11-27 (86/93); LS 2026-11-27 (1/1); MC 2026-11-27 (78/81); MI 2026-11-27 (88/89); NS 2026-11-27 (85/85); OL 2026-11-27 (73/73); PA 2026-11-27 (150/150); ST 2026-11-27 (149/150); SW 2026-11-27 (125/150); T 2026-11-27 (170/170); TO 2026-11-27 (103/109); TW 2026-11-27 (123/123); TWO 2026-11-27 (32/32); US 2026-11-27 (2724/2735); VI 2026-11-27 (1/1); WA 2026-11-27 (1/1)
-2026-11-27 23:30:12,624 WARNING radar.fundamentals: perfiles: Yahoo devuelve vacío (25 seguidos); se reintenta en la próxima ejecución
-2026-11-27 23:30:12,624 INFO radar.fundamentals: perfiles: 25 consultados (25 nuevos, 0 reintentos), 0 con industria
-2026-11-27 23:31:43,747 INFO radar.luk_run: Luk: universo 1098 (fuera: {'ADR(20) < 4%': 1105, 'valor negociado': 258, 'ADR extranjero': 105, 'capitalización': 21, 'fondo': 33}), líderes 122, setups 36, 0.7 s
-2026-11-27 23:35:49,158 INFO radar.luk_run: Luk: control de calidad en 5.0 s (media 41.7 valores/día)
-Sesión 2026-11-27 · régimen DESFAVORABLE · 3655 valores líquidos · temáticas LST, CYB, STAP, HCM, INS, BIO · 30 candidatas
-Luk · modo sugerido LARGO · L1 25 · L1b 0 · universo 1098 · líderes 122
-::notice title=Retrocesos Luk::Media de 41.7 valores al día en las últimas 120 sesiones.
+2026-11-30 23:35:04,626 INFO radar.prices: precios: 4756 de 4758 tickers
+2026-11-30 23:35:04,810 WARNING radar.prices: cotizaciones por lotes no disponibles (HTTP Error 401: ); se usan los metadatos del gráfico
+2026-11-30 23:35:11,974 INFO radar.prices: cotizaciones por gráfico: 1022 de 1022
+2026-11-30 23:35:12,225 INFO radar.pipeline: última sesión: 1022 valores sin ella en la serie diaria, 1022 cotizaciones, 959 completados
+2026-11-30 23:35:12,274 INFO radar.pipeline: barras parciales descartadas: 147
+2026-11-30 23:35:15,725 INFO radar.prices: última sesión: 64 valores atrasados, 0 completados, 64 siguen atrasados
+2026-11-30 23:35:15,750 INFO radar.pipeline: última barra por mercado: AS 2026-11-30 (57/57); AX 2026-11-30 (155/155); BR 2026-11-30 (2/2); CO 2026-11-30 (48/48); DE 2026-11-30 (67/68); HE 2026-11-30 (42/42); HK 2026-11-30 (157/157); KQ 2026-11-30 (35/35); KS 2026-11-30 (118/118); L 2026-11-30 (87/93); LS 2026-11-30 (1/1); MC 2026-11-30 (77/81); MI 2026-11-30 (87/89); NS 2026-11-30 (85/85); OL 2026-11-30 (73/73); PA 2026-11-30 (149/150); ST 2026-11-30 (149/150); SW 2026-11-30 (120/150); T 2026-11-30 (170/170); TO 2026-11-30 (105/109); TW 2026-11-30 (123/123); TWO 2026-11-30 (32/32); US 2026-11-30 (2721/2735); VI 2026-11-30 (1/1); WA 2026-11-30 (1/1)
+2026-11-30 23:35:32,238 WARNING radar.fundamentals: perfiles: Yahoo devuelve vacío (25 seguidos); se reintenta en la próxima ejecución
+2026-11-30 23:35:32,238 INFO radar.fundamentals: perfiles: 25 consultados (5 nuevos, 20 reintentos), 0 con industria
+2026-11-30 23:36:46,641 INFO radar.luk_run: Luk: universo 1086 (fuera: {'ADR(20) < 4%': 1121, 'valor negociado': 251, 'ADR extranjero': 105, 'capitalización': 21, 'fondo': 33}), líderes 126, setups 21, 0.6 s
+2026-11-30 23:39:36,672 INFO radar.luk_run: Luk: control de calidad en 4.8 s (media 41.1 valores/día)
+Sesión 2026-11-30 · régimen DESFAVORABLE · 3661 valores líquidos · temáticas CYB, LST, STAP, INS, PHA, HCM, BIO · 35 candidatas
+Luk · modo sugerido LARGO · L1 12 · L1b 0 · universo 1086 · líderes 126
+::notice title=Retrocesos Luk::Media de 41.1 valores al día en las últimas 120 sesiones.
