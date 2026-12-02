@@ -212,10 +212,10 @@
 "009420.KS": {
 "country": "",
 "industry": "",
-"last": "2026-11-23",
+"last": "2026-12-02",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "009830.KS": {
 "country": "South Korea",
@@ -884,10 +884,10 @@
 "181710.KS": {
 "country": "",
 "industry": "",
-"last": "2026-11-23",
+"last": "2026-12-02",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "192820.KS": {
 "country": "South Korea",
@@ -1006,10 +1006,10 @@
 "2269.T": {
 "country": "",
 "industry": "",
-"last": "2026-11-20",
+"last": "2026-12-02",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "229640.KS": {
 "country": "",
@@ -1346,10 +1346,10 @@
 "277810.KQ": {
 "country": "",
 "industry": "",
-"last": "2026-11-24",
+"last": "2026-12-02",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "2782.T": {
 "country": "",
@@ -1754,6 +1754,14 @@
 "industry": "Semiconductors",
 "name": "ASE Technology Holding Co., Ltd.",
 "sector": "Technology"
+},
+"3715.TW": {
+"country": "",
+"industry": "",
+"last": "2026-12-02",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "375500.KS": {
 "country": "South Korea",
@@ -2846,10 +2854,10 @@
 "7956.T": {
 "country": "",
 "industry": "",
-"last": "2026-11-20",
+"last": "2026-12-02",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "8015.T": {
 "country": "",
@@ -3296,10 +3304,10 @@
 "9983.T": {
 "country": "",
 "industry": "",
-"last": "2026-11-20",
+"last": "2026-12-02",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "9987.HK": {
 "country": "China",
@@ -5221,6 +5229,14 @@
 "name": "Astronics Corporation",
 "sector": "Industrials"
 },
+"ATT.ST": {
+"country": "",
+"industry": "",
+"last": "2026-12-02",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "ATZ.TO": {
 "country": "Canada",
 "industry": "Apparel Retail",
@@ -5812,10 +5828,10 @@
 "BCO": {
 "country": "",
 "industry": "",
-"last": "2026-11-18",
+"last": "2026-12-02",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "BCPC": {
 "country": "United States",
@@ -6118,6 +6134,14 @@
 "industry": "Medical Devices",
 "name": "Bio-Rad Laboratories, Inc.",
 "sector": "Healthcare"
+},
+"BION.SW": {
+"country": "",
+"industry": "",
+"last": "2026-12-02",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "BIP": {
 "country": "",
@@ -6534,10 +6558,10 @@
 "BRCB": {
 "country": "",
 "industry": "",
-"last": "2026-11-17",
+"last": "2026-12-02",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "BRE.MI": {
 "country": "Italy",
@@ -8368,10 +8392,10 @@
 "CRTO": {
 "country": "",
 "industry": "",
-"last": "2026-11-17",
+"last": "2026-12-02",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "CRUS": {
 "country": "United States",
@@ -8516,10 +8540,10 @@
 "CTC-A.TO": {
 "country": "",
 "industry": "",
-"last": "2026-11-23",
+"last": "2026-12-02",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "CTEV": {
 "country": "",
@@ -8892,10 +8916,10 @@
 "DBX": {
 "country": "",
 "industry": "",
-"last": "2026-11-24",
+"last": "2026-12-02",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "DC": {
 "country": "United States",
@@ -8964,6 +8988,14 @@
 "industry": "Oil & Gas Integrated",
 "name": "Diversified Energy Company",
 "sector": "Energy"
+},
+"DEC.PA": {
+"country": "",
+"industry": "",
+"last": "2026-12-02",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "DECK": {
 "country": "United States",
@@ -9394,10 +9426,10 @@
 "DSFIR.SW": {
 "country": "",
 "industry": "",
-"last": "2026-11-19",
+"last": "2026-12-02",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "DSG.TO": {
 "country": "Canada",
@@ -9878,10 +9910,10 @@
 "EMBRAC-B.ST": {
 "country": "",
 "industry": "",
-"last": "2026-11-23",
+"last": "2026-12-02",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "EMCURE.NS": {
 "country": "",
@@ -12660,10 +12692,10 @@
 "HOME.MC": {
 "country": "",
 "industry": "",
-"last": "2026-11-20",
+"last": "2026-12-02",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "HON": {
 "country": "United States",
@@ -16298,10 +16330,10 @@
 "NABL": {
 "country": "",
 "industry": "",
-"last": "2026-11-23",
+"last": "2026-12-02",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "NAC": {
 "country": "United States",
@@ -17910,10 +17942,10 @@
 "PAY": {
 "country": "",
 "industry": "",
-"last": "2026-11-24",
+"last": "2026-12-02",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "PAYC": {
 "country": "United States",
@@ -18142,10 +18174,10 @@
 "PERI": {
 "country": "",
 "industry": "",
-"last": "2026-11-17",
+"last": "2026-12-02",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "PEY.TO": {
 "country": "",
@@ -18930,10 +18962,10 @@
 "PVRINOX.NS": {
 "country": "",
 "industry": "",
-"last": "2026-11-20",
+"last": "2026-12-02",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "PWP": {
 "country": "United States",
@@ -20608,6 +20640,14 @@
 "industry": "Specialty Chemicals",
 "name": "The Sherwin-Williams Company",
 "sector": "Basic Materials"
+},
+"SHYAMMETL.NS": {
+"country": "",
+"industry": "",
+"last": "2026-12-02",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "SIBN": {
 "country": "United States",
@@ -22360,10 +22400,10 @@
 "TNGX": {
 "country": "",
 "industry": "",
-"last": "2026-11-24",
+"last": "2026-12-02",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "TNK": {
 "country": "Bermuda",
@@ -23510,10 +23550,10 @@
 "VLRS": {
 "country": "",
 "industry": "",
-"last": "2026-11-17",
+"last": "2026-12-02",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "VLTO": {
 "country": "United States",
