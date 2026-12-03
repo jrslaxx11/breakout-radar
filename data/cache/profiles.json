@@ -876,10 +876,10 @@
 "18064K.KS": {
 "country": "",
 "industry": "",
-"last": "2026-11-25",
+"last": "2026-12-03",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "181710.KS": {
 "country": "",
@@ -3743,6 +3743,14 @@
 "name": "ADT Inc.",
 "sector": "Industrials"
 },
+"ADTN": {
+"country": "",
+"industry": "",
+"last": "2026-12-03",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "ADUS": {
 "country": "United States",
 "industry": "Medical Care Facilities",
@@ -4250,6 +4258,14 @@
 "industry": "Security & Protection Services",
 "name": "Allegion plc",
 "sector": "Industrials"
+},
+"ALLFG.AS": {
+"country": "",
+"industry": "",
+"last": "2026-12-03",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "ALLN.SW": {
 "country": "",
@@ -5057,6 +5073,14 @@
 "name": "Academy Sports and Outdoors, Inc.",
 "sector": "Consumer Cyclical"
 },
+"ASPN": {
+"country": "",
+"industry": "",
+"last": "2026-12-03",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "ASR": {
 "country": "Mexico",
 "industry": "Airports & Air Services",
@@ -5716,6 +5740,14 @@
 "industry": "Aerospace & Defense",
 "name": "Bombardier Inc.",
 "sector": "Industrials"
+},
+"BBDC": {
+"country": "",
+"industry": "",
+"last": "2026-12-03",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "BBIO": {
 "country": "United States",
@@ -8290,10 +8322,10 @@
 "CRCT": {
 "country": "",
 "industry": "",
-"last": "2026-11-25",
+"last": "2026-12-03",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "CRDO": {
 "country": "Cayman Islands",
@@ -9678,6 +9710,14 @@
 "industry": "Credit Services",
 "name": "Edenred SE",
 "sector": "Financial Services"
+},
+"EDHL": {
+"country": "",
+"industry": "",
+"last": "2026-12-03",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "EDU": {
 "country": "China",
@@ -11246,6 +11286,14 @@
 "industry": "Banks - Regional",
 "name": "Five Star Bancorp",
 "sector": "Financial Services"
+},
+"FSCO": {
+"country": "",
+"industry": "",
+"last": "2026-12-03",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "FSK": {
 "country": "United States",
@@ -13003,6 +13051,14 @@
 "name": "Hexcel Corporation",
 "sector": "Industrials"
 },
+"HY": {
+"country": "",
+"industry": "",
+"last": "2026-12-03",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "HYMC": {
 "country": "United States",
 "industry": "Gold",
@@ -13147,6 +13203,14 @@
 "name": "ICICI Bank Limited",
 "sector": "Financial Services"
 },
+"ICIL.NS": {
+"country": "",
+"industry": "",
+"last": "2026-12-03",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "ICLR": {
 "country": "Ireland",
 "industry": "Diagnostics & Research",
@@ -13254,6 +13318,14 @@
 "industry": "Asset Management",
 "name": "IGM Financial Inc.",
 "sector": "Financial Services"
+},
+"IGR": {
+"country": "",
+"industry": "",
+"last": "2026-12-03",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "IHG": {
 "country": "United Kingdom",
@@ -13641,6 +13713,14 @@
 "name": "IREN Limited",
 "sector": "Financial Services"
 },
+"IRLA": {
+"country": "",
+"industry": "",
+"last": "2026-12-03",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "IRM": {
 "country": "United States",
 "industry": "REIT - Specialty",
@@ -13674,10 +13754,10 @@
 "IRWD": {
 "country": "",
 "industry": "",
-"last": "2026-11-25",
+"last": "2026-12-03",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "ISP.MI": {
 "country": "Italy",
@@ -14358,10 +14438,10 @@
 "KRSA": {
 "country": "",
 "industry": "",
-"last": "2026-11-25",
+"last": "2026-12-03",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "KRT": {
 "country": "United States",
@@ -15195,6 +15275,14 @@
 "name": "A.P. Møller - Mærsk A/S",
 "sector": "Industrials"
 },
+"MAGN": {
+"country": "",
+"industry": "",
+"last": "2026-12-03",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "MAIN": {
 "country": "United States",
 "industry": "Asset Management",
@@ -15760,6 +15848,14 @@
 "industry": "Building Materials",
 "name": "Martin Marietta Materials, Inc.",
 "sector": "Basic Materials"
+},
+"MLR": {
+"country": "",
+"industry": "",
+"last": "2026-12-03",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "MLTX": {
 "country": "Switzerland",
@@ -16725,6 +16821,14 @@
 "name": "Nektar Therapeutics",
 "sector": "Healthcare"
 },
+"NLST": {
+"country": "",
+"industry": "",
+"last": "2026-12-03",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "NLY": {
 "country": "United States",
 "industry": "REIT - Mortgage",
@@ -17065,6 +17169,14 @@
 "name": "Nu Holdings Ltd.",
 "sector": "Financial Services"
 },
+"NUAI": {
+"country": "",
+"industry": "",
+"last": "2026-12-03",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "NUE": {
 "country": "United States",
 "industry": "Steel",
@@ -17082,6 +17194,14 @@
 "industry": "Asset Management",
 "name": "Nuveen Municipal Value Fund, Inc.",
 "sector": "Financial Services"
+},
+"NUVB": {
+"country": "",
+"industry": "",
+"last": "2026-12-03",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "NVAX": {
 "country": "United States",
@@ -17604,6 +17724,14 @@
 "industry": "Credit Services",
 "name": "Oportun Financial Corporation",
 "sector": "Financial Services"
+},
+"OPTX": {
+"country": "",
+"industry": "",
+"last": "2026-12-03",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "OPY": {
 "country": "United States",
@@ -20185,6 +20313,14 @@
 "name": "Sabra Health Care REIT, Inc.",
 "sector": "Real Estate"
 },
+"SBS": {
+"country": "",
+"industry": "",
+"last": "2026-12-03",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "SBSI": {
 "country": "United States",
 "industry": "Banks - Regional",
@@ -21313,6 +21449,14 @@
 "name": "Sartorius Aktiengesellschaft",
 "sector": "Healthcare"
 },
+"SRTA": {
+"country": "",
+"industry": "",
+"last": "2026-12-03",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "SRZN": {
 "country": "United States",
 "industry": "Biotechnology",
@@ -21528,6 +21672,14 @@
 "industry": "Asset Management",
 "name": "State Street Corporation",
 "sector": "Financial Services"
+},
+"STTK": {
+"country": "",
+"industry": "",
+"last": "2026-12-03",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "STUB": {
 "country": "United States",
@@ -22314,10 +22466,10 @@
 "TLS": {
 "country": "",
 "industry": "",
-"last": "2026-11-25",
+"last": "2026-12-03",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "TLX.AX": {
 "country": "",
@@ -24720,6 +24872,14 @@
 "industry": "Banks - Regional",
 "name": "Zions Bancorporation, National Association",
 "sector": "Financial Services"
+},
+"ZIP": {
+"country": "",
+"industry": "",
+"last": "2026-12-03",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "ZLAB": {
 "country": "China",
