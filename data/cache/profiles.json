@@ -448,10 +448,10 @@
 "041510.KQ": {
 "country": "",
 "industry": "",
-"last": "2026-11-27",
+"last": "2026-12-05",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "042700.KS": {
 "country": "South Korea",
@@ -500,10 +500,10 @@
 "053800.KQ": {
 "country": "",
 "industry": "",
-"last": "2026-11-27",
+"last": "2026-12-05",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "055550.KS": {
 "country": "South Korea",
@@ -575,6 +575,14 @@
 "country": "",
 "industry": "",
 "last": "2026-11-19",
+"name": "",
+"sector": "",
+"tries": 1
+},
+"071050.KS": {
+"country": "",
+"industry": "",
+"last": "2026-12-05",
 "name": "",
 "sector": "",
 "tries": 1
@@ -901,6 +909,14 @@
 "name": "Sanki Engineering Co., Ltd.",
 "sector": "Industrials"
 },
+"1980.T": {
+"country": "",
+"industry": "",
+"last": "2026-12-05",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "204320.KS": {
 "country": "South Korea",
 "industry": "Auto Parts",
@@ -966,10 +982,10 @@
 "2212.T": {
 "country": "",
 "industry": "",
-"last": "2026-11-27",
+"last": "2026-12-05",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "2222.T": {
 "country": "Japan",
@@ -1010,6 +1026,14 @@
 "name": "",
 "sector": "",
 "tries": 2
+},
+"226950.KQ": {
+"country": "",
+"industry": "",
+"last": "2026-12-05",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "229640.KS": {
 "country": "",
@@ -1252,6 +1276,14 @@
 "industry": "Beverages - Brewers",
 "name": "Sapporo Breweries Limited",
 "sector": "Consumer Defensive"
+},
+"2503.T": {
+"country": "",
+"industry": "",
+"last": "2026-12-05",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "2513.HK": {
 "country": "China",
@@ -1677,6 +1709,14 @@
 "name": "Universal Microwave Technology, Inc.",
 "sector": "Technology"
 },
+"3529.TWO": {
+"country": "",
+"industry": "",
+"last": "2026-12-05",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "3532.TW": {
 "country": "Taiwan",
 "industry": "Semiconductor Equipment & Materials",
@@ -2005,6 +2045,14 @@
 "name": "PowerX, Inc.",
 "sector": "Industrials"
 },
+"489790.KS": {
+"country": "",
+"industry": "",
+"last": "2026-12-05",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "4911.T": {
 "country": "Japan",
 "industry": "Household & Personal Products",
@@ -2014,10 +2062,10 @@
 "4912.T": {
 "country": "",
 "industry": "",
-"last": "2026-11-27",
+"last": "2026-12-05",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "4958.TW": {
 "country": "Cayman Islands",
@@ -2540,10 +2588,10 @@
 "6869.T": {
 "country": "",
 "industry": "",
-"last": "2026-11-27",
+"last": "2026-12-05",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "6870.TWO": {
 "country": "",
@@ -2858,6 +2906,14 @@
 "name": "",
 "sector": "",
 "tries": 2
+},
+"8012.T": {
+"country": "",
+"industry": "",
+"last": "2026-12-05",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "8015.T": {
 "country": "",
@@ -3229,6 +3285,14 @@
 "name": "Shikoku Electric Power Company, Incorporated",
 "sector": "Utilities"
 },
+"9513.T": {
+"country": "",
+"industry": "",
+"last": "2026-12-05",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "9616.T": {
 "country": "",
 "industry": "",
@@ -3253,13 +3317,21 @@
 "sector": "",
 "tries": 1
 },
-"9831.T": {
+"9766.T": {
 "country": "",
 "industry": "",
-"last": "2026-11-17",
+"last": "2026-12-05",
 "name": "",
 "sector": "",
 "tries": 1
+},
+"9831.T": {
+"country": "",
+"industry": "",
+"last": "2026-12-05",
+"name": "",
+"sector": "",
+"tries": 2
 },
 "9843.T": {
 "country": "",
@@ -5279,6 +5351,14 @@
 "name": "Atlantic Union Bankshares Corporation",
 "sector": "Financial Services"
 },
+"AUB.AX": {
+"country": "",
+"industry": "",
+"last": "2026-12-05",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "AUGO": {
 "country": "United States",
 "industry": "Gold",
@@ -5971,6 +6051,14 @@
 "country": "",
 "industry": "",
 "last": "2026-11-13",
+"name": "",
+"sector": "",
+"tries": 1
+},
+"BEP-UN.TO": {
+"country": "",
+"industry": "",
+"last": "2026-12-05",
 "name": "",
 "sector": "",
 "tries": 1
@@ -7562,10 +7650,10 @@
 "CHEMM.CO": {
 "country": "",
 "industry": "",
-"last": "2026-11-27",
+"last": "2026-12-05",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "CHENNPETRO.NS": {
 "country": "India",
@@ -8282,6 +8370,14 @@
 "industry": "Capital Markets",
 "name": "Computershare Limited",
 "sector": "Financial Services"
+},
+"CPX.TO": {
+"country": "",
+"industry": "",
+"last": "2026-12-05",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "CR": {
 "country": "United States",
@@ -10347,6 +10443,14 @@
 "name": "Essex Property Trust, Inc.",
 "sector": "Real Estate"
 },
+"ESSITY-A.ST": {
+"country": "",
+"industry": "",
+"last": "2026-12-05",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "ESSITY-B.ST": {
 "country": "Sweden",
 "industry": "Household & Personal Products",
@@ -12238,6 +12342,14 @@
 "industry": "Engineering & Construction",
 "name": "Granite Construction Incorporated",
 "sector": "Industrials"
+},
+"GVT&D.NS": {
+"country": "",
+"industry": "",
+"last": "2026-12-05",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "GWO.TO": {
 "country": "Canada",
@@ -14174,6 +14286,14 @@
 "industry": "Banks - Regional",
 "name": "KeyCorp",
 "sector": "Financial Services"
+},
+"KEY.TO": {
+"country": "",
+"industry": "",
+"last": "2026-12-05",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "KEYS": {
 "country": "United States",
@@ -21239,6 +21359,14 @@
 "name": "Washington H. Soul Pattinson and Company Limited",
 "sector": "Financial Services"
 },
+"SOLARINDS.NS": {
+"country": "",
+"industry": "",
+"last": "2026-12-05",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "SOLS": {
 "country": "United States",
 "industry": "Specialty Chemicals",
@@ -22587,6 +22715,14 @@
 "name": "Tomra Systems ASA",
 "sector": "Industrials"
 },
+"TOP": {
+"country": "",
+"industry": "",
+"last": "2026-12-05",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "TOST": {
 "country": "United States",
 "industry": "Software - Infrastructure",
@@ -22772,6 +22908,14 @@
 "industry": "Oil & Gas Midstream",
 "name": "TC Energy Corporation",
 "sector": "Energy"
+},
+"TRP.TO": {
+"country": "",
+"industry": "",
+"last": "2026-12-05",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "TRS": {
 "country": "United States",
