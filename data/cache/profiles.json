@@ -956,10 +956,10 @@
 "2121.T": {
 "country": "",
 "industry": "",
-"last": "2026-11-30",
+"last": "2026-12-08",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "2162.HK": {
 "country": "China",
@@ -1184,10 +1184,10 @@
 "2412.TW": {
 "country": "",
 "industry": "",
-"last": "2026-11-23",
+"last": "2026-12-08",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "241560.KS": {
 "country": "",
@@ -1674,10 +1674,10 @@
 "3402.T": {
 "country": "",
 "industry": "",
-"last": "2026-11-27",
+"last": "2026-12-08",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "3406.TW": {
 "country": "Taiwan",
@@ -1872,10 +1872,10 @@
 "4088.T": {
 "country": "",
 "industry": "",
-"last": "2026-11-30",
+"last": "2026-12-08",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "4099.T": {
 "country": "Japan",
@@ -1928,10 +1928,10 @@
 "443060.KS": {
 "country": "",
 "industry": "",
-"last": "2026-11-27",
+"last": "2026-12-08",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "446A.T": {
 "country": "Japan",
@@ -1972,10 +1972,10 @@
 "4565.T": {
 "country": "",
 "industry": "",
-"last": "2026-11-30",
+"last": "2026-12-08",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "4568.T": {
 "country": "Japan",
@@ -2016,10 +2016,10 @@
 "4680.T": {
 "country": "",
 "industry": "",
-"last": "2026-11-30",
+"last": "2026-12-08",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "4684.T": {
 "country": "Japan",
@@ -2542,10 +2542,10 @@
 "6810.HK": {
 "country": "",
 "industry": "",
-"last": "2026-11-30",
+"last": "2026-12-08",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "6821.HK": {
 "country": "China",
@@ -2778,10 +2778,10 @@
 "7550.T": {
 "country": "",
 "industry": "",
-"last": "2026-11-30",
+"last": "2026-12-08",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "7552.T": {
 "country": "Japan",
@@ -2804,10 +2804,10 @@
 "7616.T": {
 "country": "",
 "industry": "",
-"last": "2026-11-30",
+"last": "2026-12-08",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "7711.TW": {
 "country": "Taiwan",
@@ -3296,26 +3296,26 @@
 "9616.T": {
 "country": "",
 "industry": "",
-"last": "2026-11-30",
+"last": "2026-12-08",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "9706.T": {
 "country": "",
 "industry": "",
-"last": "2026-11-30",
+"last": "2026-12-08",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "9735.T": {
 "country": "",
 "industry": "",
-"last": "2026-11-27",
+"last": "2026-12-08",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "9766.T": {
 "country": "",
@@ -3398,6 +3398,14 @@
 "industry": "Aluminum",
 "name": "Alcoa Corporation",
 "sector": "Basic Materials"
+},
+"AADX": {
+"country": "",
+"industry": "",
+"last": "2026-12-08",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "AAI.AX": {
 "country": "United States",
@@ -3604,10 +3612,10 @@
 "ACCO": {
 "country": "",
 "industry": "",
-"last": "2026-11-30",
+"last": "2026-12-08",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "ACEL": {
 "country": "United States",
@@ -4940,10 +4948,10 @@
 "ARDT": {
 "country": "",
 "industry": "",
-"last": "2026-11-30",
+"last": "2026-12-08",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "ARE": {
 "country": "United States",
@@ -6266,10 +6274,10 @@
 "BIP": {
 "country": "",
 "industry": "",
-"last": "2026-11-25",
+"last": "2026-12-08",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "BIP-UN.TO": {
 "country": "",
@@ -7772,10 +7780,10 @@
 "CJT.TO": {
 "country": "",
 "industry": "",
-"last": "2026-11-30",
+"last": "2026-12-08",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "CL": {
 "country": "United States",
@@ -9076,10 +9084,10 @@
 "DCTH": {
 "country": "",
 "industry": "",
-"last": "2026-11-30",
+"last": "2026-12-08",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "DD": {
 "country": "United States",
@@ -10032,10 +10040,10 @@
 "EMBC": {
 "country": "",
 "industry": "",
-"last": "2026-11-30",
+"last": "2026-12-08",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "EMBJ": {
 "country": "Brazil",
@@ -11248,10 +11256,10 @@
 "FOSL": {
 "country": "",
 "industry": "",
-"last": "2026-11-30",
+"last": "2026-12-08",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "FOUR": {
 "country": "United States",
@@ -12314,10 +12322,10 @@
 "GTN": {
 "country": "",
 "industry": "",
-"last": "2026-11-30",
+"last": "2026-12-08",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "GTT.PA": {
 "country": "France",
@@ -13242,10 +13250,10 @@
 "IBEX": {
 "country": "",
 "industry": "",
-"last": "2026-11-30",
+"last": "2026-12-08",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "IBKR": {
 "country": "United States",
@@ -20583,6 +20591,14 @@
 "name": "Skandinaviska Enskilda Banken AB (publ)",
 "sector": "Financial Services"
 },
+"SECT-B.ST": {
+"country": "",
+"industry": "",
+"last": "2026-12-08",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "SECU-B.ST": {
 "country": "Sweden",
 "industry": "Security & Protection Services",
@@ -22460,10 +22476,10 @@
 "THEON.AS": {
 "country": "",
 "industry": "",
-"last": "2026-11-30",
+"last": "2026-12-08",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "THFF": {
 "country": "United States",

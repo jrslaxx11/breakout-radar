@@ -6,7 +6,6 @@ ABBV,AbbVie,Health Care,Biotechnology,SPX
 ACN,Accenture,Information Technology,IT Consulting & Other Services,SPX
 ADBE,Adobe Inc.,Information Technology,Application Software,SPX
 AMD,Advanced Micro Devices,Information Technology,Semiconductors,SPX
-AES,AES Corporation,Utilities,Independent Power Producers & Energy Traders,SPX
 AFL,Aflac,Financials,Life & Health Insurance,SPX
 A,Agilent Technologies,Health Care,Life Sciences Tools & Services,SPX
 APD,Air Products,Materials,Industrial Gases,SPX
@@ -61,7 +60,6 @@ BAX,Baxter International,Health Care,Health Care Equipment,SPX
 BDX,Becton Dickinson,Health Care,Health Care Equipment,SPX
 BRK-B,Berkshire Hathaway,Financials,Multi-Sector Holdings,SPX
 BBY,Best Buy,Consumer Discretionary,Computer & Electronics Retail,SPX
-TECH,Bio-Techne,Health Care,Life Sciences Tools & Services,SPX
 BIIB,Biogen,Health Care,Biotechnology,SPX
 BLK,BlackRock,Financials,Asset Management & Custody Banks,SPX
 BX,Blackstone Inc.,Financials,Asset Management & Custody Banks,SPX
@@ -393,6 +391,7 @@ RSG,Republic Services,Industrials,Environmental & Facilities Services,SPX
 RMD,ResMed,Health Care,Health Care Equipment,SPX
 RVTY,Revvity,Health Care,Health Care Equipment,SPX
 HOOD,Robinhood Markets,Financials,Investment Banking & Brokerage,SPX
+RKT,Rocket Companies,Financials,Commercial & Residential Mortgage Finance,SPX
 ROK,Rockwell Automation,Industrials,Electrical Components & Equipment,SPX
 ROL,"Rollins, Inc.",Industrials,Environmental & Facilities Services,SPX
 ROP,Roper Technologies,Information Technology,Electronic Equipment & Instruments,SPX
@@ -407,6 +406,7 @@ SLB,Schlumberger,Energy,Oil & Gas Equipment & Services,SPX
 STX,Seagate Technology,Information Technology,"Technology Hardware, Storage & Peripherals",SPX
 SRE,Sempra,Utilities,Multi-Utilities,SPX
 NOW,ServiceNow,Information Technology,Systems Software,SPX
+SN,SharkNinja,Consumer Discretionary,Household Appliances,SPX
 SHW,Sherwin-Williams,Materials,Specialty Chemicals,SPX
 SPG,Simon Property Group,Real Estate,Retail REITs,SPX
 SKYD,Skydance,Communication Services,Movies & Entertainment,SPX
@@ -532,7 +532,7 @@ ARMK,Aramark,Consumer Discretionary,Distributors,MID
 ARW,Arrow Electronics,Information Technology,Technology Distributors,MID
 ARWR,Arrowhead Pharmaceuticals,Health Care,Biotechnology,MID
 ASB,Associated Bank,Financials,Regional Banks,MID
-ASH,Ashland Global,Materials,Diversified Chemicals,MID
+ASH,Ashland Inc.[2],Materials,Diversified Chemicals,MID
 ATI,ATI Inc.,Industrials,Aerospace & Defense,MID
 ATR,AptarGroup,Materials,"Metal, Glass & Plastic Containers",MID
 AVAV,AeroVironment,Industrials,Aerospace & Defense,MID
@@ -540,7 +540,7 @@ AVNT,Avient,Materials,Specialty Chemicals,MID
 AVT,Avnet,Information Technology,Technology Distributors,MID
 AVTR,Avantor,Health Care,Life Sciences Tools & Services,MID
 AXTA,Axalta,Materials,Specialty Chemicals,MID
-AYI,Acuity Brands,Industrials,Electrical Components & Equipment,MID
+AYI,Acuity Inc.[3],Industrials,Electrical Components & Equipment,MID
 BAH,Booz Allen Hamilton,Industrials,Research & Consulting Services,MID
 BBWI,"Bath & Body Works, Inc.",Consumer Discretionary,Other Specialty Retail,MID
 BC,Brunswick,Consumer Discretionary,Leisure Products,MID
@@ -595,7 +595,7 @@ CRBG,Corebridge Financial,Financials,Asset Management & Custody Banks,MID
 CROX,Crocs,Consumer Discretionary,Footwear,MID
 CRS,Carpenter Technology,Industrials,Industrial Machinery & Supplies & Components,MID
 CRUS,Cirrus Logic,Information Technology,Semiconductors,MID
-CSL,Carlisle Companies,Industrials,Industrial Conglomerates,MID
+CSL,Carlisle Companies,Industrials,Building Products[5],MID
 CTRE,CareTrust REIT,Real Estate,Health Care REITs,MID
 CTVA,Corteva,Materials,Fertilizers & Agricultural Chemicals,MID
 CUBE,CubeSmart,Real Estate,Industrial REITs,MID
@@ -727,7 +727,7 @@ MANH,Manhattan Associates,Information Technology,Application Software,MID
 MAT,Mattel,Consumer Discretionary,Leisure Products,MID
 MEDP,Medpace,Health Care,Life Sciences Tools & Services,MID
 MIDD,Middleby,Industrials,Industrial Machinery & Supplies & Components,MID
-MKSI,MKS Instruments,Information Technology,Semiconductor Materials & Equipment,MID
+MKSI,MKS Inc.[18],Information Technology,Semiconductor Materials & Equipment,MID
 MLI,Mueller Industries,Industrials,Industrial Machinery & Supplies & Components,MID
 MMS,Maximus Inc.,Industrials,Data Processing & Outsourced Services,MID
 MOG-A,Moog Inc.,Industrials,Aerospace & Defense,MID
@@ -774,6 +774,7 @@ OVV,Ovintiv,Energy,Oil & Gas Exploration & Production,MID
 OZK,Bank OZK,Financials,Regional Banks,MID
 PAG,Penske Automotive Group,Consumer Discretionary,Automotive Retail,MID
 PATH,UiPath,Information Technology,Systems Software,MID
+PAYC,"Paycom Software, Inc.",Industrials,Human Resource & Employment Services[25],MID
 PB,Prosperity Bancshares,Financials,Regional Banks,MID
 PBF,PBF Energy,Energy,Oil & Gas Refining & Marketing,MID
 PCTY,Paylocity,Industrials,Human Resource & Employment Services,MID
@@ -781,7 +782,7 @@ PEGA,Pegasystems,Information Technology,Application Software,MID
 PEN,"Penumbra, Inc.",Health Care,Health Care Equipment,MID
 PFGC,Performance Food Group,Consumer Staples,Food Distributors,MID
 PII,Polaris,Consumer Discretionary,Leisure Products,MID
-PINS,Pinterest,Communication Services,Interactive Home Entertainment,MID
+PINS,Pinterest,Communication Services,Interactive Media & Services[26],MID
 PK,Park Hotels & Resorts,Real Estate,Hotel & Resort REITs,MID
 PLNT,Planet Fitness,Consumer Discretionary,Leisure Facilities,MID
 PNFP,Pinnacle Financial Partners,Financials,Regional Banks,MID
@@ -801,6 +802,7 @@ RGA,Reinsurance Group of America,Financials,Reinsurance,MID
 RGEN,Repligen,Health Care,Biotechnology,MID
 RGLD,Royal Gold,Materials,Gold,MID
 RH,RH,Consumer Discretionary,Homefurnishing Retail,MID
+RIG,Transocean Ltd.,Energy,Oil & Gas Drilling[29],MID
 RLI,RLI Corp.,Financials,Property & Casualty Insurance,MID
 RMBS,Rambus,Information Technology,Semiconductors,MID
 RNR,RenaissanceRe,Financials,Reinsurance,MID
@@ -830,7 +832,6 @@ SLGN,Silgan Holdings,Materials,"Metal, Glass & Plastic Containers",MID
 SLM,SLM Corp,Financials,Consumer Finance,MID
 SMG,Scotts Miracle-Gro Company,Materials,Fertilizers & Agricultural Chemicals,MID
 SMTC,Semtech,Information Technology,Semiconductors,MID
-SN,SharkNinja,Consumer Discretionary,Household Appliances,MID
 SNX,TD Synnex,Information Technology,Technology Distributors,MID
 SOLS,Solstice Advanced Materials,Materials,Specialty Chemicals,MID
 SON,Sonoco,Materials,Paper & Plastic Packaging Products & Materials,MID
@@ -845,7 +846,6 @@ STWD,Starwood Property Trust,Financials,Mortgage REITs,MID
 SUI,Sun Communities,Real Estate,Single-Family Residential REITs,MID
 SWX,Southwest Gas Corp,Utilities,Gas Utilities,MID
 SYNA,Synaptics,Information Technology,Semiconductors,MID
-TCBI,Texas Capital Bancshares,Financials,Regional Banks,MID
 TEX,Terex,Industrials,Construction Machinery & Heavy Transportation Equipment,MID
 THC,Tenet Health,Health Care,Health Care Facilities,MID
 THG,Hanover Insurance,Financials,Property & Casualty Insurance,MID
@@ -860,6 +860,7 @@ TRU,TransUnion,Industrials,Research & Consulting Services,MID
 TTC,Toro,Industrials,Agricultural & Farm Machinery,MID
 TTEK,Tetra Tech,Industrials,Construction & Engineering,MID
 TTMI,TTM Technologies,Information Technology,Electronic Manufacturing Services,MID
+TXCP[35],Texas Capital Bancshares,Financials,Regional Banks,MID
 TXNM,TXNM Energy,Utilities,Electric Utilities,MID
 TXRH,Texas Roadhouse,Consumer Discretionary,Restaurants,MID
 UBSI,United Bankshares,Financials,Regional Banks,MID
@@ -870,7 +871,6 @@ UMBF,UMB Financial Corp.,Financials,Regional Banks,MID
 UNM,Unum,Financials,Life & Health Insurance,MID
 USFD,US Foods,Consumer Staples,Food Distributors,MID
 UTHR,United Therapeutics,Health Care,Biotechnology,MID
-VAL,Valaris,Energy,Oil & Gas Drilling,MID
 VC,Visteon,Consumer Discretionary,Automotive Parts & Equipment,MID
 VFC,VF Corporation,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",MID
 VIAV,Viavi Solutions,Information Technology,Communications Equipment,MID
@@ -1201,7 +1201,6 @@ LAUR,"Laureate Education, Inc.",Consumer Discretionary,Education Services,SML
 LAZ,Lazard,Financials,Diversified Capital Markets,SML
 LBRT,"Liberty Energy, Inc.",Energy,Oil & Gas Equipment & Services,SML
 LCII,LCI Industries,Consumer Discretionary,Automotive Parts & Equipment,SML
-LEG,Leggett & Platt,Consumer Discretionary,Home Furnishings,SML
 LEU,Centrus Energy Corp.,Energy,Coal & Consumable Fuels,SML
 LFST,Lifestance Health,Health Care,Health Care Services,SML
 LGIH,LGI Homes,Consumer Discretionary,Homebuilding,SML
@@ -1299,7 +1298,6 @@ OTTR,Otter Tail Corporation,Utilities,Electric Utilities,SML
 OUT,Outfront Media,Real Estate,Other Specialized REITs,SML
 PAHC,Phibro Animal Health,Health Care,Pharmaceuticals,SML
 PARR,"Par Pacific Holdings, Inc.",Energy,Oil & Gas Refining & Marketing,SML
-PAYC,Paycom,Industrials,Human Resource & Employment Services,SML
 PAYO,Payoneer Global Inc.,Financials,Transaction & Payment Processing Services,SML
 PATK,"Patrick Industries, Inc.",Consumer Discretionary,Automotive Parts & Equipment,SML
 PBH,Prestige Consumer Healthcare,Health Care,Pharmaceuticals,SML
@@ -1418,6 +1416,7 @@ TBBK,"The Bancorp, Inc.",Financials,Regional Banks,SML
 TDC,Teradata,Information Technology,IT Consulting & Other Services,SML
 TDS,"Telephone and Data Systems, Inc.",Communication Services,Integrated Telecommunication Services,SML
 TDW,"Tidewater, Inc.",Energy,Oil & Gas Equipment & Services,SML
+TENB,"Tenable, Inc.",Information Technology,Application Software,SML
 TFIN,"Triumph Bancorp, Inc.",Financials,Regional Banks,SML
 TFX,Teleflex,Health Care,Health Care Equipment,SML
 TGTX,"TG Therapeutics, Inc.",Health Care,Biotechnology,SML
