@@ -1044,8 +1044,7 @@ CVBF,CVB Financial Corp.,Financials,Regional Banks,SML
 CVCO,"Cavco Industries, Inc.",Consumer Discretionary,Homebuilding,SML
 CVI,"CVR Energy, Inc.",Energy,Oil & Gas Refining & Marketing,SML
 CVSA,Covista Inc.,Consumer Discretionary,Education Services,SML
-CWEN,"Clearway Energy, Inc. (Class C)",Utilities,Renewable Electricity,SML
-CWEN-A,"Clearway Energy, Inc. (Class A)",Utilities,Renewable Electricity,SML
+CWEN,"Clearway Energy, Inc.",Utilities,Renewable Electricity,SML
 CWK,Cushman & Wakefield plc,Real Estate,Real Estate Services,SML
 CWST,"Casella Waste Systems, Inc.",Industrials,Environmental & Facilities Services,SML
 CWT,California Water Service Group,Utilities,Water Utilities,SML
@@ -1365,7 +1364,8 @@ ROG,Rogers Corporation,Information Technology,Electronic Components,SML
 RRR,"Red Rock Resorts, Inc.",Consumer Discretionary,Casinos & Gaming,SML
 RSI,"Rush Street Interactive, Inc.",Consumer Discretionary,Casinos & Gaming,SML
 RUN,Sunrun,Industrials,Building Products,SML
-RUSHA,Rush Enterprises,Industrials,Construction Machinery & Heavy Transportation Equipment,SML
+RUSHA,Rush Enterprises (Class A),Industrials,Construction Machinery & Heavy Transportation Equipment,SML
+RUSHB,Rush Enterprises (Class B),Industrials,Construction Machinery & Heavy Transportation Equipment,SML
 RXO,"RXO, Inc.",Industrials,Cargo Ground Transportation,SML
 SAFE,"Safehold, Inc.",Real Estate,Other Specialized REITs,SML
 SABR,Sabre,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",SML

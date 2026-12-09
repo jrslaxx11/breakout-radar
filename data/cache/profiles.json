@@ -486,10 +486,10 @@
 "051900.KS": {
 "country": "",
 "industry": "",
-"last": "2026-11-27",
+"last": "2026-12-09",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "0522.HK": {
 "country": "Singapore",
@@ -1540,10 +1540,10 @@
 "3086.T": {
 "country": "",
 "industry": "",
-"last": "2026-11-30",
+"last": "2026-12-09",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "3097.T": {
 "country": "Japan",
@@ -7072,10 +7072,10 @@
 "CAE": {
 "country": "",
 "industry": "",
-"last": "2026-11-24",
+"last": "2026-12-09",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "CAE.TO": {
 "country": "Canada",
@@ -7400,10 +7400,10 @@
 "CCSI": {
 "country": "",
 "industry": "",
-"last": "2026-11-25",
+"last": "2026-12-09",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "CCXI": {
 "country": "",
@@ -10093,6 +10093,14 @@
 "name": "Emerson Electric Co.",
 "sector": "Industrials"
 },
+"EMR.AX": {
+"country": "",
+"industry": "",
+"last": "2026-12-09",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "EMSN.SW": {
 "country": "Switzerland",
 "industry": "Specialty Chemicals",
@@ -10914,10 +10922,10 @@
 "FET": {
 "country": "",
 "industry": "",
-"last": "2026-11-19",
+"last": "2026-12-09",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "FFBC": {
 "country": "United States",
@@ -13456,10 +13464,10 @@
 "IIIV": {
 "country": "",
 "industry": "",
-"last": "2026-11-25",
+"last": "2026-12-09",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "IIPR": {
 "country": "United States",
@@ -13664,10 +13672,10 @@
 "INSW": {
 "country": "",
 "industry": "",
-"last": "2026-11-24",
+"last": "2026-12-09",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "INTA": {
 "country": "United States",
@@ -14861,6 +14869,14 @@
 "name": "LifeStance Health Group, Inc.",
 "sector": "Healthcare"
 },
+"LFTO": {
+"country": "",
+"industry": "",
+"last": "2026-12-09",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "LFUS": {
 "country": "United States",
 "industry": "Electronic Components",
@@ -15942,10 +15958,10 @@
 "MKTX": {
 "country": "",
 "industry": "",
-"last": "2026-11-24",
+"last": "2026-12-09",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "ML.PA": {
 "country": "",
@@ -17590,10 +17606,10 @@
 "OCTV": {
 "country": "",
 "industry": "",
-"last": "2026-11-24",
+"last": "2026-12-09",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "OCUL": {
 "country": "United States",
@@ -18038,10 +18054,10 @@
 "OUT": {
 "country": "",
 "industry": "",
-"last": "2026-11-19",
+"last": "2026-12-09",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "OUT1V.HE": {
 "country": "",
@@ -18714,10 +18730,10 @@
 "PLUS": {
 "country": "",
 "industry": "",
-"last": "2026-11-18",
+"last": "2026-12-09",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "PLXS": {
 "country": "United States",
@@ -18930,10 +18946,10 @@
 "PRCT": {
 "country": "",
 "industry": "",
-"last": "2026-11-24",
+"last": "2026-12-09",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "PRDO": {
 "country": "United States",
@@ -19339,13 +19355,21 @@
 "name": "QuinStreet, Inc.",
 "sector": "Communication Services"
 },
-"QPOWER.NS": {
+"QNT": {
 "country": "",
 "industry": "",
-"last": "2026-11-17",
+"last": "2026-12-09",
 "name": "",
 "sector": "",
 "tries": 1
+},
+"QPOWER.NS": {
+"country": "",
+"industry": "",
+"last": "2026-12-09",
+"name": "",
+"sector": "",
+"tries": 2
 },
 "QQ.L": {
 "country": "United Kingdom",
@@ -19502,10 +19526,10 @@
 "RCO.PA": {
 "country": "",
 "industry": "",
-"last": "2026-11-04",
+"last": "2026-12-09",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "RCUS": {
 "country": "United States",
@@ -20125,6 +20149,14 @@
 "name": "Rush Enterprises, Inc.",
 "sector": "Consumer Cyclical"
 },
+"RUSHB": {
+"country": "",
+"industry": "",
+"last": "2026-12-09",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "RVLV": {
 "country": "United States",
 "industry": "Internet Retail",
@@ -20373,13 +20405,21 @@
 "name": "Nordnet AB (publ)",
 "sector": "Financial Services"
 },
-"SB": {
+"SAX.DE": {
 "country": "",
 "industry": "",
-"last": "2026-11-16",
+"last": "2026-12-09",
 "name": "",
 "sector": "",
 "tries": 1
+},
+"SB": {
+"country": "",
+"industry": "",
+"last": "2026-12-09",
+"name": "",
+"sector": "",
+"tries": 2
 },
 "SB1NO.OL": {
 "country": "Norway",
@@ -21631,6 +21671,14 @@
 "name": "Sasol Limited",
 "sector": "Basic Materials"
 },
+"SSMR": {
+"country": "",
+"industry": "",
+"last": "2026-12-09",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "SSNC": {
 "country": "United States",
 "industry": "Software - Application",
@@ -22182,10 +22230,10 @@
 "TCMD": {
 "country": "",
 "industry": "",
-"last": "2026-11-25",
+"last": "2026-12-09",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "TCOM": {
 "country": "Singapore",
@@ -22836,10 +22884,10 @@
 "TRGP": {
 "country": "",
 "industry": "",
-"last": "2026-11-12",
+"last": "2026-12-09",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "TRI": {
 "country": "Canada",
@@ -24008,10 +24056,10 @@
 "VRSN": {
 "country": "",
 "industry": "",
-"last": "2026-11-19",
+"last": "2026-12-09",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "VRT": {
 "country": "United States",
@@ -24926,10 +24974,10 @@
 "YPSN.SW": {
 "country": "",
 "industry": "",
-"last": "2026-11-19",
+"last": "2026-12-09",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "YSS": {
 "country": "United States",
