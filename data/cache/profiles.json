@@ -5019,6 +5019,14 @@
 "name": "Archrock, Inc.",
 "sector": "Energy"
 },
+"ARQQ": {
+"country": "",
+"industry": "",
+"last": "2026-12-11",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "ARQT": {
 "country": "United States",
 "industry": "Biotechnology",
@@ -5690,6 +5698,14 @@
 "industry": "Consulting Services",
 "name": "Booz Allen Hamilton Holding Corporation",
 "sector": "Industrials"
+},
+"BAKKA.OL": {
+"country": "",
+"industry": "",
+"last": "2026-12-11",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "BALL": {
 "country": "United States",
@@ -6523,6 +6539,14 @@
 "name": "Danone S.A.",
 "sector": "Consumer Defensive"
 },
+"BNAI": {
+"country": "",
+"industry": "",
+"last": "2026-12-11",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "BNL": {
 "country": "United States",
 "industry": "REIT - Diversified",
@@ -7183,6 +7207,14 @@
 "name": "CarGurus, Inc.",
 "sector": "Communication Services"
 },
+"CARL": {
+"country": "",
+"industry": "",
+"last": "2026-12-11",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "CARL-B.CO": {
 "country": "Denmark",
 "industry": "Beverages - Brewers",
@@ -7255,11 +7287,27 @@
 "name": "Commonwealth Bank of Australia",
 "sector": "Financial Services"
 },
+"CBAN": {
+"country": "",
+"industry": "",
+"last": "2026-12-11",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "CBC": {
 "country": "United States",
 "industry": "Banks - Regional",
 "name": "Central Bancompany, Inc.",
 "sector": "Financial Services"
+},
+"CBIO": {
+"country": "",
+"industry": "",
+"last": "2026-12-11",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "CBK.DE": {
 "country": "Germany",
@@ -8885,6 +8933,14 @@
 "name": "Curtiss-Wright Corporation",
 "sector": "Industrials"
 },
+"CWBC": {
+"country": "",
+"industry": "",
+"last": "2026-12-11",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "CWEN": {
 "country": "United States",
 "industry": "Utilities - Renewable",
@@ -8946,6 +9002,14 @@
 "industry": "Auto Manufacturers",
 "name": "China Yuchai International Limited",
 "sector": "Consumer Cyclical"
+},
+"CYPH": {
+"country": "",
+"industry": "",
+"last": "2026-12-11",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "CYRX": {
 "country": "United States",
@@ -9826,10 +9890,10 @@
 "EDHL": {
 "country": "",
 "industry": "",
-"last": "2026-12-03",
+"last": "2026-12-11",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "EDU": {
 "country": "China",
@@ -10555,6 +10619,14 @@
 "name": "Evonik Industries AG",
 "sector": "Basic Materials"
 },
+"EVLV": {
+"country": "",
+"industry": "",
+"last": "2026-12-11",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "EVMN": {
 "country": "",
 "industry": "",
@@ -10760,6 +10832,14 @@
 "industry": "Building Products & Equipment",
 "name": "Fortune Brands Innovations, Inc.",
 "sector": "Industrials"
+},
+"FBIZ": {
+"country": "",
+"industry": "",
+"last": "2026-12-11",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "FBK": {
 "country": "United States",
@@ -11664,6 +11744,14 @@
 "industry": "Railroads",
 "name": "The Greenbrier Companies, Inc.",
 "sector": "Industrials"
+},
+"GCO": {
+"country": "",
+"industry": "",
+"last": "2026-12-11",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "GCT": {
 "country": "United States",
@@ -13647,6 +13735,14 @@
 "name": "Ingredion Incorporated",
 "sector": "Consumer Defensive"
 },
+"INIO": {
+"country": "",
+"industry": "",
+"last": "2026-12-11",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "INMD": {
 "country": "Israel",
 "industry": "Medical Devices",
@@ -13852,10 +13948,10 @@
 "IRLA": {
 "country": "",
 "industry": "",
-"last": "2026-12-03",
+"last": "2026-12-11",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "IRM": {
 "country": "United States",
@@ -13890,10 +13986,10 @@
 "IRWD": {
 "country": "",
 "industry": "",
-"last": "2026-12-03",
+"last": "2026-12-11",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "ISP.MI": {
 "country": "Italy",
@@ -15841,6 +15937,14 @@
 "name": "MGM Resorts International",
 "sector": "Consumer Cyclical"
 },
+"MGN": {
+"country": "",
+"industry": "",
+"last": "2026-12-11",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "MGNI": {
 "country": "United States",
 "industry": "Advertising Agencies",
@@ -16976,10 +17080,10 @@
 "NLST": {
 "country": "",
 "industry": "",
-"last": "2026-12-03",
+"last": "2026-12-11",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "NLY": {
 "country": "United States",
@@ -17154,10 +17258,10 @@
 "NPI.TO": {
 "country": "",
 "industry": "",
-"last": "2026-11-27",
+"last": "2026-12-11",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "NPK": {
 "country": "United States",
@@ -17194,6 +17298,14 @@
 "industry": "Biotechnology",
 "name": "Nurix Therapeutics, Inc.",
 "sector": "Healthcare"
+},
+"NRK": {
+"country": "",
+"industry": "",
+"last": "2026-12-11",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "NSC": {
 "country": "United States",
@@ -17527,6 +17639,14 @@
 "sector": "",
 "tries": 1
 },
+"NXP": {
+"country": "",
+"industry": "",
+"last": "2026-12-11",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "NXPI": {
 "country": "Netherlands",
 "industry": "Semiconductors",
@@ -17850,8 +17970,10 @@
 "OOMA": {
 "country": "",
 "industry": "",
+"last": "2026-12-11",
 "name": "",
-"sector": ""
+"sector": "",
+"tries": 1
 },
 "OPCH": {
 "country": "United States",
@@ -20027,6 +20149,14 @@
 "name": "Laboratorios Farmaceuticos Rovi, S.A.",
 "sector": "Healthcare"
 },
+"RPC": {
+"country": "",
+"industry": "",
+"last": "2026-12-11",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "RPD": {
 "country": "United States",
 "industry": "Software - Infrastructure",
@@ -20586,6 +20716,14 @@
 "industry": "Electronics & Computer Distribution",
 "name": "ScanSource, Inc.",
 "sector": "Technology"
+},
+"SCZM": {
+"country": "",
+"industry": "",
+"last": "2026-12-11",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "SD": {
 "country": "",
@@ -23959,6 +24097,14 @@
 "name": "Vonovia SE",
 "sector": "Real Estate"
 },
+"VNDA": {
+"country": "",
+"industry": "",
+"last": "2026-12-11",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "VNO": {
 "country": "United States",
 "industry": "REIT - Office",
@@ -25092,10 +25238,10 @@
 "ZIP": {
 "country": "",
 "industry": "",
-"last": "2026-12-03",
+"last": "2026-12-11",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "ZLAB": {
 "country": "China",
