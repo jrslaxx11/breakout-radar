@@ -678,10 +678,10 @@
 "097950.KS": {
 "country": "",
 "industry": "",
-"last": "2026-11-27",
+"last": "2026-12-12",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "0981.HK": {
 "country": "China",
@@ -814,10 +814,10 @@
 "145020.KQ": {
 "country": "",
 "industry": "",
-"last": "2026-11-20",
+"last": "2026-12-12",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "1515.T": {
 "country": "Japan",
@@ -913,6 +913,14 @@
 "country": "",
 "industry": "",
 "last": "2026-12-05",
+"name": "",
+"sector": "",
+"tries": 1
+},
+"2002.T": {
+"country": "",
+"industry": "",
+"last": "2026-12-12",
 "name": "",
 "sector": "",
 "tries": 1
@@ -1245,6 +1253,14 @@
 "name": "",
 "sector": ""
 },
+"2474.TW": {
+"country": "",
+"industry": "",
+"last": "2026-12-12",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "2486.TW": {
 "country": "Taiwan",
 "industry": "Electronic Components",
@@ -1330,8 +1346,10 @@
 "263750.KQ": {
 "country": "",
 "industry": "",
+"last": "2026-12-12",
 "name": "",
-"sector": ""
+"sector": "",
+"tries": 1
 },
 "2648.HK": {
 "country": "China",
@@ -1525,6 +1543,14 @@
 "name": "Tripod Technology Corporation",
 "sector": "Technology"
 },
+"3046.T": {
+"country": "",
+"industry": "",
+"last": "2026-12-12",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "307950.KS": {
 "country": "South Korea",
 "industry": "Information Technology Services",
@@ -1653,6 +1679,14 @@
 "name": "Ardentec Corporation",
 "sector": "Technology"
 },
+"3293.TWO": {
+"country": "",
+"industry": "",
+"last": "2026-12-12",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "3317.HK": {
 "country": "China",
 "industry": "Information Technology Services",
@@ -1733,6 +1767,14 @@
 "country": "",
 "industry": "",
 "last": "2026-11-13",
+"name": "",
+"sector": "",
+"tries": 1
+},
+"3549.T": {
+"country": "",
+"industry": "",
+"last": "2026-12-12",
 "name": "",
 "sector": "",
 "tries": 1
@@ -1877,6 +1919,14 @@
 "sector": "",
 "tries": 3
 },
+"4091.T": {
+"country": "",
+"industry": "",
+"last": "2026-12-12",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "4099.T": {
 "country": "Japan",
 "industry": "Specialty Chemicals",
@@ -1932,6 +1982,14 @@
 "name": "",
 "sector": "",
 "tries": 2
+},
+"4452.T": {
+"country": "",
+"industry": "",
+"last": "2026-12-12",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "446A.T": {
 "country": "Japan",
@@ -2386,7 +2444,15 @@
 "6457.T": {
 "country": "",
 "industry": "",
-"last": "2026-11-27",
+"last": "2026-12-12",
+"name": "",
+"sector": "",
+"tries": 2
+},
+"6460.T": {
+"country": "",
+"industry": "",
+"last": "2026-12-12",
 "name": "",
 "sector": "",
 "tries": 1
@@ -2402,6 +2468,14 @@
 "industry": "Specialty Industrial Machinery",
 "name": "PILLAR Corporation",
 "sector": "Industrials"
+},
+"6508.T": {
+"country": "",
+"industry": "",
+"last": "2026-12-12",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "6510.TWO": {
 "country": "Taiwan",
@@ -2532,6 +2606,14 @@
 "industry": "Electronic Components",
 "name": "Fositek Corp.",
 "sector": "Technology"
+},
+"6806.T": {
+"country": "",
+"industry": "",
+"last": "2026-12-12",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "6809.HK": {
 "country": "China",
@@ -2808,6 +2890,14 @@
 "name": "",
 "sector": "",
 "tries": 3
+},
+"7630.T": {
+"country": "",
+"industry": "",
+"last": "2026-12-12",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "7711.TW": {
 "country": "Taiwan",
@@ -3301,6 +3391,14 @@
 "sector": "",
 "tries": 3
 },
+"9633.HK": {
+"country": "",
+"industry": "",
+"last": "2026-12-12",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "9706.T": {
 "country": "",
 "industry": "",
@@ -3392,6 +3490,14 @@
 "industry": "Diagnostics & Research",
 "name": "Agilent Technologies, Inc.",
 "sector": "Healthcare"
+},
+"A3M.MC": {
+"country": "",
+"industry": "",
+"last": "2026-12-12",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "AA": {
 "country": "United States",
@@ -4627,6 +4733,14 @@
 "name": "Amrize Ltd",
 "sector": "Basic Materials"
 },
+"AMRZ.SW": {
+"country": "",
+"industry": "",
+"last": "2026-12-12",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "AMS.MC": {
 "country": "Spain",
 "industry": "Information Technology Services",
@@ -5434,6 +5548,14 @@
 "industry": "Semiconductors",
 "name": "Broadcom Inc.",
 "sector": "Technology"
+},
+"AVGO.TO": {
+"country": "",
+"industry": "",
+"last": "2026-12-12",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "AVIO.MI": {
 "country": "Italy",
@@ -6278,6 +6400,14 @@
 "industry": "Medical Devices",
 "name": "Bio-Rad Laboratories, Inc.",
 "sector": "Healthcare"
+},
+"BIOA-B.ST": {
+"country": "",
+"industry": "",
+"last": "2026-12-12",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "BION.SW": {
 "country": "",
@@ -11221,6 +11351,14 @@
 "name": "Flight Centre Travel Group Limited",
 "sector": "Consumer Cyclical"
 },
+"FLUOROCHEM.NS": {
+"country": "",
+"industry": "",
+"last": "2026-12-12",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "FLUT": {
 "country": "United States",
 "industry": "Gambling",
@@ -13792,6 +13930,14 @@
 "industry": "Semiconductors",
 "name": "Intel Corporation",
 "sector": "Technology"
+},
+"INTC.TO": {
+"country": "",
+"industry": "",
+"last": "2026-12-12",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "INTU": {
 "country": "United States",
@@ -16571,6 +16717,14 @@
 "name": "Micron Technology, Inc.",
 "sector": "Technology"
 },
+"MU.TO": {
+"country": "",
+"industry": "",
+"last": "2026-12-12",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "MUC": {
 "country": "United States",
 "industry": "Asset Management",
@@ -17558,6 +17712,14 @@
 "industry": "Banks - Regional",
 "name": "Northwest Bancshares, Inc.",
 "sector": "Financial Services"
+},
+"NWC.TO": {
+"country": "",
+"industry": "",
+"last": "2026-12-12",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "NWE": {
 "country": "United States",
@@ -19968,6 +20130,14 @@
 "industry": "Asset Management",
 "name": "Raymond James Financial, Inc.",
 "sector": "Financial Services"
+},
+"RKFORGE.NS": {
+"country": "",
+"industry": "",
+"last": "2026-12-12",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "RKLB": {
 "country": "United States",

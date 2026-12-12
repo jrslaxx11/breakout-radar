@@ -1,17 +1,14 @@
-2026-12-11 11:51:07,730 INFO radar.prices: precios: 5876 de 5877 tickers
-2026-12-11 11:51:09,340 INFO radar.universe: universo EE. UU.: 2642 líquidos de 5877 cotizados
-2026-12-11 11:59:16,714 INFO radar.prices: precios: 4744 de 4746 tickers
-2026-12-11 11:59:17,189 WARNING radar.prices: cotizaciones por lotes no disponibles (HTTP Error 401: ); se usan los metadatos del gráfico
-2026-12-11 11:59:17,655 INFO radar.prices: cotizaciones por gráfico: 19 de 19
-2026-12-11 11:59:17,657 INFO radar.pipeline: última sesión: 19 valores sin ella en la serie diaria, 19 cotizaciones, 0 completados
-2026-12-11 11:59:17,763 INFO radar.pipeline: barras parciales descartadas: 945
-2026-12-11 11:59:19,839 INFO radar.prices: última sesión: 19 valores atrasados, 0 completados, 19 siguen atrasados
-2026-12-11 11:59:19,873 INFO radar.pipeline: última barra por mercado: AS 2026-12-10 (57/57); AX 2026-12-11 (153/155); BR 2026-12-10 (2/2); CO 2026-12-10 (49/49); DE 2026-12-10 (67/68); HE 2026-12-10 (42/42); HK 2026-12-11 (156/157); KQ 2026-12-11 (35/35); KS 2026-12-11 (118/118); L 2026-12-10 (89/90); LS 2026-12-10 (1/1); MC 2026-12-10 (80/80); MI 2026-12-10 (89/89); NS 2026-12-11 (85/85); OL 2026-12-10 (74/74); PA 2026-12-10 (149/149); ST 2026-12-10 (150/150); SW 2026-12-10 (150/150); T 2026-12-11 (169/169); TO 2026-12-10 (110/113); TW 2026-12-11 (122/122); TWO 2026-12-11 (33/33); US 2026-12-10 (2711/2722); VI 2026-12-10 (1/1); WA 2026-12-10 (1/1)
-2026-12-11 11:59:20,117 INFO radar.pipeline: sesión 2026-12-10: 891 series recortadas a esa fecha (mercados que ya cotizaron el día siguiente)
-2026-12-11 11:59:50,318 WARNING radar.fundamentals: perfiles: Yahoo devuelve vacío (25 seguidos); se reintenta en la próxima ejecución
-2026-12-11 11:59:50,318 INFO radar.fundamentals: perfiles: 25 consultados (18 nuevos, 7 reintentos), 0 con industria
-2026-12-11 12:01:38,969 INFO radar.luk_run: Luk: universo 879 (fuera: {'ADR(20) < 4%': 1295, 'valor negociado': 272, 'ADR extranjero': 103, 'capitalización': 24, 'fondo': 38}), líderes 104, setups 62, 0.9 s
-2026-12-11 12:05:49,330 INFO radar.luk_run: Luk: control de calidad en 7.3 s (media 41.1 valores/día)
-Sesión 2026-12-10 · régimen DESFAVORABLE · 3663 valores líquidos · temáticas CYB, LST, STAP, PHA, ITS, BIO · 28 candidatas
-Luk · modo sugerido NEUTRO · L1 48 · L1b 13 · universo 879 · líderes 104
-::notice title=Retrocesos Luk::Media de 41.1 valores al día en las últimas 120 sesiones.
+2026-12-12 12:00:56,945 INFO radar.prices: precios: 4755 de 4757 tickers
+2026-12-12 12:00:57,096 WARNING radar.prices: cotizaciones por lotes no disponibles (HTTP Error 401: ); se usan los metadatos del gráfico
+2026-12-12 12:00:57,249 INFO radar.prices: cotizaciones por gráfico: 21 de 21
+2026-12-12 12:00:57,252 INFO radar.pipeline: última sesión: 21 valores sin ella en la serie diaria, 21 cotizaciones, 6 completados
+2026-12-12 12:00:58,609 INFO radar.prices: última sesión: 15 valores atrasados, 0 completados, 15 siguen atrasados
+2026-12-12 12:00:58,633 INFO radar.pipeline: última barra por mercado: AS 2026-12-11 (57/57); AX 2026-12-11 (155/155); BR 2026-12-11 (2/2); CO 2026-12-11 (48/48); DE 2026-12-11 (67/68); HE 2026-12-11 (42/42); HK 2026-12-11 (155/155); KQ 2026-12-11 (32/32); KS 2026-12-11 (122/122); L 2026-12-11 (97/97); LS 2026-12-11 (1/1); MC 2026-12-11 (81/81); MI 2026-12-11 (87/87); NS 2026-12-11 (84/84); OL 2026-12-11 (73/73); PA 2026-12-11 (150/150); ST 2026-12-11 (150/150); SW 2026-12-11 (150/150); T 2026-12-11 (169/169); TO 2026-12-11 (120/122); TW 2026-12-11 (126/126); TWO 2026-12-11 (29/29); US 2026-12-11 (2710/2722); VI 2026-12-11 (1/1); WA 2026-12-11 (1/1)
+2026-12-12 12:00:58,695 INFO radar.pipeline: sesión 2026-12-11: 9 series recortadas a esa fecha (mercados que ya cotizaron el día siguiente)
+2026-12-12 12:01:15,306 WARNING radar.fundamentals: perfiles: Yahoo devuelve vacío (25 seguidos); se reintenta en la próxima ejecución
+2026-12-12 12:01:15,306 INFO radar.fundamentals: perfiles: 25 consultados (21 nuevos, 4 reintentos), 0 con industria
+2026-12-12 12:02:18,559 INFO radar.luk_run: Luk: universo 880 (fuera: {'ADR(20) < 4%': 1293, 'valor negociado': 266, 'ADR extranjero': 103, 'capitalización': 23, 'fondo': 38}), líderes 97, setups 66, 0.5 s
+2026-12-12 12:04:31,670 INFO radar.luk_run: Luk: control de calidad en 4.1 s (media 41.3 valores/día)
+Sesión 2026-12-11 · régimen DESFAVORABLE · 3639 valores líquidos · temáticas CYB, LST, STAP, ITS, PHA, BIO · 25 candidatas
+Luk · modo sugerido NEUTRO · L1 59 · L1b 5 · universo 880 · líderes 97
+::notice title=Retrocesos Luk::Media de 41.3 valores al día en las últimas 120 sesiones.
