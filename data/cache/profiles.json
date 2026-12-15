@@ -500,10 +500,10 @@
 "053800.KQ": {
 "country": "",
 "industry": "",
-"last": "2026-12-05",
+"last": "2026-12-15",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "055550.KS": {
 "country": "South Korea",
@@ -614,10 +614,10 @@
 "0823.HK": {
 "country": "",
 "industry": "",
-"last": "2026-11-20",
+"last": "2026-12-15",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "084370.KQ": {
 "country": "",
@@ -912,10 +912,10 @@
 "1980.T": {
 "country": "",
 "industry": "",
-"last": "2026-12-05",
+"last": "2026-12-15",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "2002.T": {
 "country": "",
@@ -990,10 +990,10 @@
 "2212.T": {
 "country": "",
 "industry": "",
-"last": "2026-12-05",
+"last": "2026-12-15",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "2222.T": {
 "country": "Japan",
@@ -1296,10 +1296,10 @@
 "2503.T": {
 "country": "",
 "industry": "",
-"last": "2026-12-05",
+"last": "2026-12-15",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "2513.HK": {
 "country": "China",
@@ -1496,10 +1496,10 @@
 "3023.TW": {
 "country": "",
 "industry": "",
-"last": "2026-11-23",
+"last": "2026-12-15",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "3026.TW": {
 "country": "Taiwan",
@@ -1746,10 +1746,10 @@
 "3529.TWO": {
 "country": "",
 "industry": "",
-"last": "2026-12-05",
+"last": "2026-12-15",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "3532.TW": {
 "country": "Taiwan",
@@ -2120,10 +2120,10 @@
 "4912.T": {
 "country": "",
 "industry": "",
-"last": "2026-12-05",
+"last": "2026-12-15",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "4958.TW": {
 "country": "Cayman Islands",
@@ -2670,10 +2670,10 @@
 "6869.T": {
 "country": "",
 "industry": "",
-"last": "2026-12-05",
+"last": "2026-12-15",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "6870.TWO": {
 "country": "",
@@ -2822,10 +2822,10 @@
 "7282.T": {
 "country": "",
 "industry": "",
-"last": "2026-11-20",
+"last": "2026-12-15",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "7327.T": {
 "country": "Japan",
@@ -3418,18 +3418,18 @@
 "9766.T": {
 "country": "",
 "industry": "",
-"last": "2026-12-05",
+"last": "2026-12-15",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "9831.T": {
 "country": "",
 "industry": "",
-"last": "2026-12-05",
+"last": "2026-12-15",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "9843.T": {
 "country": "",
@@ -5017,6 +5017,14 @@
 "name": "Aptiv PLC",
 "sector": "Consumer Cyclical"
 },
+"APTX.TO": {
+"country": "",
+"industry": "",
+"last": "2026-12-15",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "AQN": {
 "country": "Canada",
 "industry": "Utilities - Diversified",
@@ -6204,10 +6212,10 @@
 "BEP-UN.TO": {
 "country": "",
 "industry": "",
-"last": "2026-12-05",
+"last": "2026-12-15",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "BEPC": {
 "country": "United States",
@@ -8560,10 +8568,10 @@
 "CPX.TO": {
 "country": "",
 "industry": "",
-"last": "2026-12-05",
+"last": "2026-12-15",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "CR": {
 "country": "United States",
@@ -9034,10 +9042,10 @@
 "CVNA": {
 "country": "",
 "industry": "",
-"last": "2026-11-16",
+"last": "2026-12-15",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "CVS": {
 "country": "United States",
@@ -10596,6 +10604,14 @@
 "industry": "Copper",
 "name": "Ero Copper Corp.",
 "sector": "Basic Materials"
+},
+"EROC": {
+"country": "",
+"industry": "",
+"last": "2026-12-15",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "EROK": {
 "country": "",
@@ -13899,6 +13915,14 @@
 "name": "Innodata Inc.",
 "sector": "Technology"
 },
+"INOXINDIA.NS": {
+"country": "",
+"industry": "",
+"last": "2026-12-15",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "INSM": {
 "country": "United States",
 "industry": "Biotechnology",
@@ -16118,10 +16142,10 @@
 "MH": {
 "country": "",
 "industry": "",
-"last": "2026-11-16",
+"last": "2026-12-15",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "MHD": {
 "country": "United States",
@@ -17318,10 +17342,10 @@
 "NOBA.ST": {
 "country": "",
 "industry": "",
-"last": "2026-11-18",
+"last": "2026-12-15",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "NOC": {
 "country": "United States",
@@ -17616,10 +17640,10 @@
 "NUVB": {
 "country": "",
 "industry": "",
-"last": "2026-12-03",
+"last": "2026-12-15",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "NVAX": {
 "country": "United States",
@@ -18576,6 +18600,14 @@
 "industry": "Integrated Freight & Logistics",
 "name": "Pitney Bowes Inc.",
 "sector": "Industrials"
+},
+"PBLS": {
+"country": "",
+"industry": "",
+"last": "2026-12-15",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "PBR": {
 "country": "Brazil",
@@ -22392,10 +22424,10 @@
 "SXT": {
 "country": "",
 "industry": "",
-"last": "2026-11-16",
+"last": "2026-12-15",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "SY1.DE": {
 "country": "Germany",
@@ -23098,10 +23130,10 @@
 "TOP": {
 "country": "",
 "industry": "",
-"last": "2026-12-05",
+"last": "2026-12-15",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "TOST": {
 "country": "United States",
@@ -24884,10 +24916,10 @@
 "WN.TO": {
 "country": "",
 "industry": "",
-"last": "2026-11-27",
+"last": "2026-12-15",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "WNC": {
 "country": "United States",

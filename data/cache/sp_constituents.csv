@@ -860,7 +860,7 @@ TRU,TransUnion,Industrials,Research & Consulting Services,MID
 TTC,Toro,Industrials,Agricultural & Farm Machinery,MID
 TTEK,Tetra Tech,Industrials,Construction & Engineering,MID
 TTMI,TTM Technologies,Information Technology,Electronic Manufacturing Services,MID
-TXCP[35],Texas Capital Bancshares,Financials,Regional Banks,MID
+TXCP,Texas Capital Bancshares[35],Financials,Regional Banks,MID
 TXNM,TXNM Energy,Utilities,Electric Utilities,MID
 TXRH,Texas Roadhouse,Consumer Discretionary,Restaurants,MID
 UBSI,United Bankshares,Financials,Regional Banks,MID
@@ -1289,6 +1289,7 @@ OFG,OFG Bancorp,Financials,Regional Banks,SML
 OGN,Organon & Co.,Health Care,Pharmaceuticals,SML
 OI,"O-I Glass, Inc.",Materials,"Metal, Glass & Plastic Containers",SML
 OII,"Oceaneering International, Inc.",Energy,Oil & Gas Equipment & Services,SML
+OLN,Olin Corporation,Materials,Diversified Chemicals,SML
 OMCL,Omnicell,Health Care,Health Care Technology,SML
 OPLN,"OPENLANE, Inc.",Industrials,Diversified Support Services,SML
 OSIS,"OSI Systems, Inc.",Information Technology,Electronic Equipment & Instruments,SML
@@ -1341,7 +1342,6 @@ PTON,"Peloton Interactive, Inc.",Consumer Discretionary,Leisure Products,SML
 PZZA,Papa John's Pizza,Consumer Discretionary,Restaurants,SML
 QDEL,QuidelOrtho,Health Care,Health Care Supplies,SML
 QNST,"QuinStreet, Inc.",Communication Services,Interactive Media & Services,SML
-QRVO,Qorvo,Information Technology,Semiconductors,SML
 QTWO,"Q2 Holdings, Inc.",Information Technology,Application Software,SML
 RAMP,"LiveRamp Holdings, Inc.",Information Technology,Application Software,SML
 RAL,Ralliant Corp,Information Technology,Electronic Equipment & Instruments,SML
@@ -1481,6 +1481,7 @@ WERN,Werner Enterprises,Industrials,Cargo Ground Transportation,SML
 WGO,"Winnebago Industries, Inc.",Consumer Discretionary,Automobile Manufacturers,SML
 WHD,"Cactus, Inc.",Energy,Oil & Gas Equipment & Services,SML
 WINA,Winmark,Consumer Discretionary,Other Specialty Retail,SML
+WK,Workiva,Information Technology,Application Software,SML
 WKC,World Kinect Corporation,Energy,Oil & Gas Refining & Marketing,SML
 WLY,John Wiley & Sons,Communication Services,Publishing,SML
 WOR,Worthington Enterprises,Industrials,Building Products,SML
