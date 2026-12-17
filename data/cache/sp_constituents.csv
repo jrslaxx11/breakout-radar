@@ -909,7 +909,6 @@ ABCB,Ameris Bancorp,Financials,Regional Banks,SML
 ABG,Asbury Automotive Group,Consumer Discretionary,Automotive Retail,SML
 ABM,"ABM Industries, Inc.",Industrials,Environmental & Facilities Services,SML
 ABR,Arbor Realty Trust,Financials,Mortgage REITs,SML
-ACA,"Arcosa, Inc.",Industrials,Construction & Engineering,SML
 ACAD,Acadia Pharmaceuticals,Health Care,Pharmaceuticals,SML
 ACHC,Acadia Healthcare,Health Care,Health Care Facilities,SML
 ACIW,ACI Worldwide,Information Technology,Application Software,SML
@@ -1142,6 +1141,7 @@ HCI,"HCI Group, Inc.",Financials,Property & Casualty Insurance,SML
 HCSG,"Healthcare Services Group, Inc.",Industrials,Environmental & Facilities Services,SML
 HE,"Hawaiian Electric Industries, Inc.",Utilities,Electric Utilities,SML
 HFWA,Heritage Financial Corporation,Financials,Regional Banks,SML
+HHH,Howard Hughes Holdings,Real Estate,Real Estate Development,SML
 HIW,Highwoods Properties,Real Estate,Office REITs,SML
 HLIT,Harmonic Inc.,Information Technology,Communications Equipment,SML
 HLX,"Helix Energy Solutions Group, Inc.",Energy,Oil & Gas Equipment & Services,SML

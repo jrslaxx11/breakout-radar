@@ -486,10 +486,10 @@
 "051900.KS": {
 "country": "",
 "industry": "",
-"last": "2026-12-09",
+"last": "2026-12-17",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "0522.HK": {
 "country": "Singapore",
@@ -1010,10 +1010,10 @@
 "2264.T": {
 "country": "",
 "industry": "",
-"last": "2026-11-27",
+"last": "2026-12-17",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "2268.HK": {
 "country": "China",
@@ -1192,10 +1192,10 @@
 "2412.TW": {
 "country": "",
 "industry": "",
-"last": "2026-12-08",
+"last": "2026-12-17",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "241560.KS": {
 "country": "",
@@ -1330,6 +1330,14 @@
 "industry": "Rental & Leasing Services",
 "name": "BOC Aviation Limited",
 "sector": "Industrials"
+},
+"2597.TW": {
+"country": "",
+"industry": "",
+"last": "2026-12-17",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "2603.TW": {
 "country": "Taiwan",
@@ -1708,10 +1716,10 @@
 "3402.T": {
 "country": "",
 "industry": "",
-"last": "2026-12-08",
+"last": "2026-12-17",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "3406.TW": {
 "country": "Taiwan",
@@ -1978,10 +1986,10 @@
 "443060.KS": {
 "country": "",
 "industry": "",
-"last": "2026-12-08",
+"last": "2026-12-17",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "4452.T": {
 "country": "",
@@ -2106,10 +2114,10 @@
 "489790.KS": {
 "country": "",
 "industry": "",
-"last": "2026-12-05",
+"last": "2026-12-17",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "4911.T": {
 "country": "Japan",
@@ -3410,10 +3418,10 @@
 "9735.T": {
 "country": "",
 "industry": "",
-"last": "2026-12-08",
+"last": "2026-12-17",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "9766.T": {
 "country": "",
@@ -5492,10 +5500,10 @@
 "AUB.AX": {
 "country": "",
 "industry": "",
-"last": "2026-12-05",
+"last": "2026-12-17",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "AUGO": {
 "country": "United States",
@@ -6428,10 +6436,10 @@
 "BIP": {
 "country": "",
 "industry": "",
-"last": "2026-12-08",
+"last": "2026-12-17",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "BIP-UN.TO": {
 "country": "",
@@ -10048,10 +10056,10 @@
 "EE": {
 "country": "",
 "industry": "",
-"last": "2026-11-16",
+"last": "2026-12-17",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "EEFT": {
 "country": "United States",
@@ -10648,10 +10656,10 @@
 "ESLT": {
 "country": "",
 "industry": "",
-"last": "2026-11-16",
+"last": "2026-12-17",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "ESNT": {
 "country": "Bermuda",
@@ -13714,10 +13722,10 @@
 "IIIV": {
 "country": "",
 "industry": "",
-"last": "2026-12-09",
+"last": "2026-12-17",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "IIPR": {
 "country": "United States",
@@ -15066,10 +15074,10 @@
 "LCLN": {
 "country": "",
 "industry": "",
-"last": "2026-11-23",
+"last": "2026-12-17",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "LDO.MI": {
 "country": "Italy",
@@ -15146,10 +15154,10 @@
 "LFTO": {
 "country": "",
 "industry": "",
-"last": "2026-12-09",
+"last": "2026-12-17",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "LFUS": {
 "country": "United States",
@@ -17920,10 +17928,10 @@
 "OCTV": {
 "country": "",
 "industry": "",
-"last": "2026-12-09",
+"last": "2026-12-17",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "OCUL": {
 "country": "United States",
@@ -19682,10 +19690,10 @@
 "QNT": {
 "country": "",
 "industry": "",
-"last": "2026-12-09",
+"last": "2026-12-17",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "QPOWER.NS": {
 "country": "",
@@ -19850,10 +19858,10 @@
 "RCO.PA": {
 "country": "",
 "industry": "",
-"last": "2026-12-09",
+"last": "2026-12-17",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "RCUS": {
 "country": "United States",
@@ -20748,10 +20756,10 @@
 "SAX.DE": {
 "country": "",
 "industry": "",
-"last": "2026-12-09",
+"last": "2026-12-17",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "SB": {
 "country": "",
@@ -20982,10 +20990,10 @@
 "SECT-B.ST": {
 "country": "",
 "industry": "",
-"last": "2026-12-08",
+"last": "2026-12-17",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "SECU-B.ST": {
 "country": "Sweden",
@@ -21833,6 +21841,14 @@
 "name": "Spectrum Brands Holdings, Inc.",
 "sector": "Consumer Defensive"
 },
+"SPCX": {
+"country": "",
+"industry": "",
+"last": "2026-12-17",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "SPG": {
 "country": "United States",
 "industry": "REIT - Retail",
@@ -22578,10 +22594,10 @@
 "TCMD": {
 "country": "",
 "industry": "",
-"last": "2026-12-09",
+"last": "2026-12-17",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "TCOM": {
 "country": "Singapore",
@@ -22872,10 +22888,10 @@
 "THEON.AS": {
 "country": "",
 "industry": "",
-"last": "2026-12-08",
+"last": "2026-12-17",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "THFF": {
 "country": "United States",
@@ -23204,10 +23220,10 @@
 "TRE.MC": {
 "country": "",
 "industry": "",
-"last": "2026-11-11",
+"last": "2026-12-17",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "TREE": {
 "country": "",
@@ -24808,6 +24824,14 @@
 "industry": "Furnishings, Fixtures & Appliances",
 "name": "Whirlpool Corporation",
 "sector": "Consumer Cyclical"
+},
+"WIHL.ST": {
+"country": "",
+"industry": "",
+"last": "2026-12-17",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "WINA": {
 "country": "United States",
