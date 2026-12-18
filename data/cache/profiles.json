@@ -304,8 +304,10 @@
 "016360.KS": {
 "country": "",
 "industry": "",
+"last": "2026-12-18",
 "name": "",
-"sector": ""
+"sector": "",
+"tries": 1
 },
 "017670.KS": {
 "country": "South Korea",
@@ -1478,10 +1480,10 @@
 "298040.KS": {
 "country": "",
 "industry": "",
-"last": "2026-11-23",
+"last": "2026-12-18",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "3006.TW": {
 "country": "Taiwan",
@@ -1530,8 +1532,10 @@
 "3036.TW": {
 "country": "",
 "industry": "",
+"last": "2026-12-18",
 "name": "",
-"sector": ""
+"sector": "",
+"tries": 1
 },
 "3037.TW": {
 "country": "Taiwan",
@@ -1774,10 +1778,10 @@
 "3533.TW": {
 "country": "",
 "industry": "",
-"last": "2026-11-13",
+"last": "2026-12-18",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "3549.T": {
 "country": "",
@@ -1848,10 +1852,10 @@
 "3715.TW": {
 "country": "",
 "industry": "",
-"last": "2026-12-02",
+"last": "2026-12-18",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "375500.KS": {
 "country": "South Korea",
@@ -2664,10 +2668,10 @@
 "6861.T": {
 "country": "",
 "industry": "",
-"last": "2026-11-27",
+"last": "2026-12-18",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "6869.HK": {
 "country": "China",
@@ -2720,10 +2724,10 @@
 "6951.T": {
 "country": "",
 "industry": "",
-"last": "2026-12-10",
+"last": "2026-12-18",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "6952.T": {
 "country": "Japan",
@@ -3086,6 +3090,14 @@
 "name": "",
 "sector": "",
 "tries": 2
+},
+"8237.T": {
+"country": "",
+"industry": "",
+"last": "2026-12-18",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "8242.T": {
 "country": "",
@@ -5262,10 +5274,10 @@
 "ASMDEE-B.ST": {
 "country": "",
 "industry": "",
-"last": "2026-11-20",
+"last": "2026-12-18",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "ASML": {
 "country": "Netherlands",
@@ -5474,10 +5486,10 @@
 "ATT.ST": {
 "country": "",
 "industry": "",
-"last": "2026-12-10",
+"last": "2026-12-18",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "ATZ.TO": {
 "country": "Canada",
@@ -8308,10 +8320,10 @@
 "CNXN": {
 "country": "",
 "industry": "",
-"last": "2026-11-18",
+"last": "2026-12-18",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "COAG": {
 "country": "",
@@ -8954,10 +8966,10 @@
 "CU.TO": {
 "country": "",
 "industry": "",
-"last": "2026-11-24",
+"last": "2026-12-18",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "CUBE": {
 "country": "United States",
@@ -9702,8 +9714,10 @@
 "DOW.AX": {
 "country": "",
 "industry": "",
+"last": "2026-12-18",
 "name": "",
-"sector": ""
+"sector": "",
+"tries": 1
 },
 "DOX": {
 "country": "United States",
@@ -10624,10 +10638,10 @@
 "EROK": {
 "country": "",
 "industry": "",
-"last": "2026-11-25",
+"last": "2026-12-18",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "ES": {
 "country": "United States",
@@ -10688,10 +10702,10 @@
 "ESSITY-A.ST": {
 "country": "",
 "industry": "",
-"last": "2026-12-05",
+"last": "2026-12-18",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "ESSITY-B.ST": {
 "country": "Sweden",
@@ -13137,6 +13151,14 @@
 "name": "Honeywell International Inc.",
 "sector": "Industrials"
 },
+"HONA": {
+"country": "",
+"industry": "",
+"last": "2026-12-18",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "HONASA.NS": {
 "country": "",
 "industry": "",
@@ -13460,10 +13482,10 @@
 "HZN": {
 "country": "",
 "industry": "",
-"last": "2026-11-18",
+"last": "2026-12-18",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "HZO": {
 "country": "United States",
@@ -16350,10 +16372,10 @@
 "MNPR": {
 "country": "",
 "industry": "",
-"last": "2026-11-16",
+"last": "2026-12-18",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "MNRO": {
 "country": "United States",
@@ -16648,10 +16670,10 @@
 "MTCH": {
 "country": "",
 "industry": "",
-"last": "2026-12-10",
+"last": "2026-12-18",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "MTD": {
 "country": "Switzerland",
@@ -19492,10 +19514,10 @@
 "PTON": {
 "country": "",
 "industry": "",
-"last": "2026-11-10",
+"last": "2026-12-18",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "PTRN": {
 "country": "United States",
@@ -20630,10 +20652,10 @@
 "SAGA-B.ST": {
 "country": "",
 "industry": "",
-"last": "2026-12-10",
+"last": "2026-12-18",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "SAH": {
 "country": "United States",
@@ -21914,10 +21936,10 @@
 "SPTX": {
 "country": "",
 "industry": "",
-"last": "2026-11-18",
+"last": "2026-12-18",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "SPXC": {
 "country": "United States",
@@ -23014,10 +23036,10 @@
 "TLN": {
 "country": "",
 "industry": "",
-"last": "2026-12-10",
+"last": "2026-12-18",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "TLS": {
 "country": "",
@@ -23248,10 +23270,10 @@
 "TRGP": {
 "country": "",
 "industry": "",
-"last": "2026-12-09",
+"last": "2026-12-18",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "TRI": {
 "country": "Canada",
@@ -25044,10 +25066,10 @@
 "WSE": {
 "country": "",
 "industry": "",
-"last": "2026-11-12",
+"last": "2026-12-18",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "WSFS": {
 "country": "United States",
