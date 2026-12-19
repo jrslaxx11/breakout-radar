@@ -3811,6 +3811,14 @@
 "name": "Accenture plc",
 "sector": "Technology"
 },
+"ACNB": {
+"country": "",
+"industry": "",
+"last": "2026-12-19",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "ACO-X.TO": {
 "country": "Canada",
 "industry": "Utilities - Diversified",
@@ -5161,6 +5169,14 @@
 "name": "Archrock, Inc.",
 "sector": "Energy"
 },
+"AROW": {
+"country": "",
+"industry": "",
+"last": "2026-12-19",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "ARQQ": {
 "country": "",
 "industry": "",
@@ -6081,6 +6097,14 @@
 "name": "Brunello Cucinelli S.p.A.",
 "sector": "Consumer Cyclical"
 },
+"BCAL": {
+"country": "",
+"industry": "",
+"last": "2026-12-19",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "BCAT": {
 "country": "United States",
 "industry": "Asset Management",
@@ -6154,6 +6178,14 @@
 "industry": "Communication Equipment",
 "name": "Belden Inc.",
 "sector": "Technology"
+},
+"BDJ": {
+"country": "",
+"industry": "",
+"last": "2026-12-19",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "BDT.TO": {
 "country": "Canada",
@@ -6429,6 +6461,14 @@
 "name": "Bio-Rad Laboratories, Inc.",
 "sector": "Healthcare"
 },
+"BIOA": {
+"country": "",
+"industry": "",
+"last": "2026-12-19",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "BIOA-B.ST": {
 "country": "",
 "industry": "",
@@ -6700,10 +6740,10 @@
 "BNAI": {
 "country": "",
 "industry": "",
-"last": "2026-12-11",
+"last": "2026-12-19",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "BNL": {
 "country": "United States",
@@ -7097,6 +7137,14 @@
 "name": "BorgWarner Inc.",
 "sector": "Consumer Cyclical"
 },
+"BWFG": {
+"country": "",
+"industry": "",
+"last": "2026-12-19",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "BWIN": {
 "country": "United States",
 "industry": "Insurance Brokers",
@@ -7368,10 +7416,10 @@
 "CARL": {
 "country": "",
 "industry": "",
-"last": "2026-12-11",
+"last": "2026-12-19",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "CARL-B.CO": {
 "country": "Denmark",
@@ -11157,6 +11205,14 @@
 "name": "Franklin Electric Co., Inc.",
 "sector": "Industrials"
 },
+"FENC": {
+"country": "",
+"industry": "",
+"last": "2026-12-19",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "FER": {
 "country": "Netherlands",
 "industry": "Engineering & Construction",
@@ -11920,6 +11976,14 @@
 "industry": "Railroads",
 "name": "The Greenbrier Companies, Inc.",
 "sector": "Industrials"
+},
+"GCMG": {
+"country": "",
+"industry": "",
+"last": "2026-12-19",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "GCO": {
 "country": "",
@@ -14121,6 +14185,14 @@
 "name": "Ipsen S.A.",
 "sector": "Healthcare"
 },
+"IQMX": {
+"country": "",
+"industry": "",
+"last": "2026-12-19",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "IQV": {
 "country": "United States",
 "industry": "Diagnostics & Research",
@@ -14132,6 +14204,14 @@
 "industry": "Specialty Industrial Machinery",
 "name": "Ingersoll Rand Inc.",
 "sector": "Industrials"
+},
+"IRD": {
+"country": "",
+"industry": "",
+"last": "2026-12-19",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "IRDM": {
 "country": "United States",
@@ -14148,10 +14228,10 @@
 "IRLA": {
 "country": "",
 "industry": "",
-"last": "2026-12-11",
+"last": "2026-12-19",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "IRM": {
 "country": "United States",
@@ -14525,6 +14605,14 @@
 "country": "",
 "industry": "",
 "last": "2026-11-16",
+"name": "",
+"sector": "",
+"tries": 1
+},
+"KBDC": {
+"country": "",
+"industry": "",
+"last": "2026-12-19",
 "name": "",
 "sector": "",
 "tries": 1
@@ -15361,6 +15449,14 @@
 "name": "Lemonade, Inc.",
 "sector": "Financial Services"
 },
+"LMRI": {
+"country": "",
+"industry": "",
+"last": "2026-12-19",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "LMT": {
 "country": "United States",
 "industry": "Aerospace & Defense",
@@ -15584,6 +15680,14 @@
 "industry": "Copper",
 "name": "Lundin Mining Corporation",
 "sector": "Basic Materials"
+},
+"LUMN": {
+"country": "",
+"industry": "",
+"last": "2026-12-19",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "LUN.TO": {
 "country": "",
@@ -16863,6 +16967,14 @@
 "name": "BlackRock MuniYield Quality Fund III, Inc.",
 "sector": "Financial Services"
 },
+"MYN": {
+"country": "",
+"industry": "",
+"last": "2026-12-19",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "MYRG": {
 "country": "United States",
 "industry": "Engineering & Construction",
@@ -17923,6 +18035,14 @@
 "name": "Obsidian Energy Ltd.",
 "sector": "Energy"
 },
+"OBIO": {
+"country": "",
+"industry": "",
+"last": "2026-12-19",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "OBK": {
 "country": "United States",
 "industry": "Banks - Regional",
@@ -18556,6 +18676,14 @@
 "industry": "Asset Management",
 "name": "Patria Investments Limited",
 "sector": "Financial Services"
+},
+"PAXS": {
+"country": "",
+"industry": "",
+"last": "2026-12-19",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "PAY": {
 "country": "",
@@ -19703,6 +19831,14 @@
 "name": "Quantum Corporation",
 "sector": "Technology"
 },
+"QNBC": {
+"country": "",
+"industry": "",
+"last": "2026-12-19",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "QNST": {
 "country": "United States",
 "industry": "Advertising Agencies",
@@ -20563,6 +20699,14 @@
 "name": "RXO, Inc.",
 "sector": "Industrials"
 },
+"RXST": {
+"country": "",
+"industry": "",
+"last": "2026-12-19",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "RY": {
 "country": "Canada",
 "industry": "Banks - Diversified",
@@ -21155,6 +21299,14 @@
 "name": "Super Group (SGHC) Limited",
 "sector": "Consumer Cyclical"
 },
+"SGHT": {
+"country": "",
+"industry": "",
+"last": "2026-12-19",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "SGI": {
 "country": "United States",
 "industry": "Furnishings, Fixtures & Appliances",
@@ -21547,6 +21699,14 @@
 "name": "SL Green Realty Corp.",
 "sector": "Real Estate"
 },
+"SLGL": {
+"country": "",
+"industry": "",
+"last": "2026-12-19",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "SLGN": {
 "country": "United States",
 "industry": "Packaging & Containers",
@@ -21577,11 +21737,27 @@
 "name": "Solaria Energía y Medio Ambiente, S.A.",
 "sector": "Utilities"
 },
+"SLRC": {
+"country": "",
+"industry": "",
+"last": "2026-12-19",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "SLS": {
 "country": "United States",
 "industry": "Biotechnology",
 "name": "SELLAS Life Sciences Group, Inc.",
 "sector": "Healthcare"
+},
+"SLTE": {
+"country": "",
+"industry": "",
+"last": "2026-12-19",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "SLVM": {
 "country": "United States",
