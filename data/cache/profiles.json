@@ -765,6 +765,14 @@
 "name": "Nan Ya Plastics Corporation",
 "sector": "Basic Materials"
 },
+"1304.HK": {
+"country": "",
+"industry": "",
+"last": "2026-12-22",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "1308.HK": {
 "country": "Hong Kong",
 "industry": "Marine Shipping",
@@ -858,6 +866,14 @@
 "industry": "Household & Personal Products",
 "name": "Kolmar Korea Co., Ltd.",
 "sector": "Consumer Defensive"
+},
+"1651.HK": {
+"country": "",
+"industry": "",
+"last": "2026-12-22",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "175330.KS": {
 "country": "South Korea",
@@ -970,6 +986,14 @@
 "name": "",
 "sector": "",
 "tries": 3
+},
+"215A.T": {
+"country": "",
+"industry": "",
+"last": "2026-12-22",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "2162.HK": {
 "country": "China",
@@ -1146,6 +1170,14 @@
 "industry": "Semiconductors",
 "name": "Realtek Semiconductor Corp.",
 "sector": "Technology"
+},
+"2382.HK": {
+"country": "",
+"industry": "",
+"last": "2026-12-22",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "2382.TW": {
 "country": "Taiwan",
@@ -1529,6 +1561,14 @@
 "name": "Novatek Microelectronics Corp.",
 "sector": "Technology"
 },
+"3035.TW": {
+"country": "",
+"industry": "",
+"last": "2026-12-22",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "3036.TW": {
 "country": "",
 "industry": "",
@@ -1594,6 +1634,14 @@
 "industry": "Department Stores",
 "name": "Isetan Mitsukoshi Holdings Ltd.",
 "sector": "Consumer Cyclical"
+},
+"310210.KQ": {
+"country": "",
+"industry": "",
+"last": "2026-12-22",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "3105.T": {
 "country": "Japan",
@@ -1690,6 +1738,14 @@
 "industry": "Semiconductors",
 "name": "Ardentec Corporation",
 "sector": "Technology"
+},
+"328130.KQ": {
+"country": "",
+"industry": "",
+"last": "2026-12-22",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "3293.TWO": {
 "country": "",
@@ -1963,6 +2019,14 @@
 "name": "Sumitomo Bakelite Company Limited",
 "sector": "Basic Materials"
 },
+"4208.T": {
+"country": "",
+"industry": "",
+"last": "2026-12-22",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "4368.T": {
 "country": "Japan",
 "industry": "Chemicals",
@@ -2065,6 +2129,14 @@
 "name": "ISU Specialty Chemical Co., Ltd.",
 "sector": ""
 },
+"4576.TW": {
+"country": "",
+"industry": "",
+"last": "2026-12-22",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "4578.T": {
 "country": "Japan",
 "industry": "Drug Manufacturers - General",
@@ -2082,6 +2154,14 @@
 "industry": "Specialty Chemicals",
 "name": "Nippon Paint Holdings Co., Ltd.",
 "sector": "Basic Materials"
+},
+"4631.T": {
+"country": "",
+"industry": "",
+"last": "2026-12-22",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "4680.T": {
 "country": "",
@@ -2275,6 +2355,14 @@
 "name": "",
 "sector": ""
 },
+"6113.T": {
+"country": "",
+"industry": "",
+"last": "2026-12-22",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "6134.T": {
 "country": "Japan",
 "industry": "Specialty Industrial Machinery",
@@ -2429,6 +2517,14 @@
 "sector": "",
 "tries": 1
 },
+"6414.TW": {
+"country": "",
+"industry": "",
+"last": "2026-12-22",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "6415.TW": {
 "country": "Cayman Islands",
 "industry": "Semiconductors",
@@ -2561,6 +2657,14 @@
 "country": "",
 "industry": "",
 "last": "2026-11-11",
+"name": "",
+"sector": "",
+"tries": 1
+},
+"6703.T": {
+"country": "",
+"industry": "",
+"last": "2026-12-22",
 "name": "",
 "sector": "",
 "tries": 1
@@ -2746,6 +2850,14 @@
 "industry": "",
 "name": "",
 "sector": ""
+},
+"6965.T": {
+"country": "",
+"industry": "",
+"last": "2026-12-22",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "6971.T": {
 "country": "Japan",
@@ -3415,6 +3527,14 @@
 "country": "",
 "industry": "",
 "last": "2026-12-12",
+"name": "",
+"sector": "",
+"tries": 1
+},
+"9697.T": {
+"country": "",
+"industry": "",
+"last": "2026-12-22",
 "name": "",
 "sector": "",
 "tries": 1
@@ -6828,6 +6948,14 @@
 "industry": "",
 "name": "",
 "sector": ""
+},
+"BOSCHLTD.NS": {
+"country": "",
+"industry": "",
+"last": "2026-12-22",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "BOT": {
 "country": "",
@@ -11825,6 +11953,14 @@
 "name": "Fortis Inc.",
 "sector": "Utilities"
 },
+"FTS.TO": {
+"country": "",
+"industry": "",
+"last": "2026-12-22",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "FTT.TO": {
 "country": "Canada",
 "industry": "Industrial Distribution",
@@ -12272,6 +12408,14 @@
 "industry": "Banks - Regional",
 "name": "Société Générale Société anonyme",
 "sector": "Financial Services"
+},
+"GLENMARK.NS": {
+"country": "",
+"industry": "",
+"last": "2026-12-22",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "GLIBK": {
 "country": "",
@@ -14926,6 +15070,14 @@
 "industry": "Specialty Chemicals",
 "name": "Koppers Holdings Inc.",
 "sector": "Basic Materials"
+},
+"KPN.AS": {
+"country": "",
+"industry": "",
+"last": "2026-12-22",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "KR": {
 "country": "United States",
@@ -17999,6 +18151,14 @@
 "name": "Nextpower Inc.",
 "sector": "Technology"
 },
+"NXT.AX": {
+"country": "",
+"industry": "",
+"last": "2026-12-22",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "NYT": {
 "country": "United States",
 "industry": "Publishing",
@@ -19501,6 +19661,14 @@
 "name": "Primo Brands Corporation",
 "sector": "Consumer Defensive"
 },
+"PROT.OL": {
+"country": "",
+"industry": "",
+"last": "2026-12-22",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "PRSU": {
 "country": "United States",
 "industry": "Travel Services",
@@ -20110,6 +20278,14 @@
 "industry": "Industrial Distribution",
 "name": "Reece Limited",
 "sector": "Industrials"
+},
+"REI-UN.TO": {
+"country": "",
+"industry": "",
+"last": "2026-12-22",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "RELIANCE.NS": {
 "country": "India",
@@ -21259,6 +21435,14 @@
 "name": "Sandfire Resources Limited",
 "sector": "Basic Materials"
 },
+"SFSN.SW": {
+"country": "",
+"industry": "",
+"last": "2026-12-22",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "SFST": {
 "country": "",
 "industry": "",
@@ -21788,6 +21972,14 @@
 "industry": "Banks - Regional",
 "name": "SmartFinancial, Inc.",
 "sector": "Financial Services"
+},
+"SMC": {
+"country": "",
+"industry": "",
+"last": "2026-12-22",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "SMCI": {
 "country": "United States",
@@ -22702,6 +22894,14 @@
 "industry": "Telecom Services",
 "name": "AT&T Inc.",
 "sector": "Communication Services"
+},
+"TA.TO": {
+"country": "",
+"industry": "",
+"last": "2026-12-22",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "TAC": {
 "country": "Canada",
