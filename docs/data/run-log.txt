@@ -1,15 +1,214 @@
-2026-12-22 03:34:21,069 INFO radar.prices: precios: 4767 de 4768 tickers
-2026-12-22 03:34:21,487 WARNING radar.prices: cotizaciones por lotes no disponibles (HTTP Error 401: ); se usan los metadatos del gráfico
-2026-12-22 03:34:33,664 INFO radar.prices: cotizaciones por gráfico: 999 de 999
-2026-12-22 03:34:34,052 INFO radar.pipeline: última sesión: 999 valores sin ella en la serie diaria, 999 cotizaciones, 947 completados
-2026-12-22 03:34:34,141 INFO radar.pipeline: barras parciales descartadas: 789
-2026-12-22 03:34:37,462 INFO radar.prices: última sesión: 53 valores atrasados, 0 completados, 53 siguen atrasados
-2026-12-22 03:34:37,495 INFO radar.pipeline: última barra por mercado: AS 2026-12-21 (57/57); AX 2026-12-21 (156/157); BR 2026-12-21 (2/2); CO 2026-12-21 (48/48); DE 2026-12-21 (67/68); HE 2026-12-21 (41/41); HK 2026-12-21 (152/152); KQ 2026-12-21 (36/36); KS 2026-12-21 (118/118); L 2026-12-21 (85/99); LS 2026-12-21 (1/1); MC 2026-12-21 (75/81); MI 2026-12-21 (84/85); NS 2026-12-21 (84/84); OL 2026-12-21 (72/72); PA 2026-12-21 (149/150); ST 2026-12-21 (149/150); SW 2026-12-21 (137/150); T 2026-12-21 (168/168); TO 2026-12-21 (107/110); TW 2026-12-21 (123/123); TWO 2026-12-21 (30/30); US 2026-12-21 (2734/2746); VI 2026-12-21 (1/1); WA 2026-12-21 (1/1)
-2026-12-22 03:34:37,594 INFO radar.pipeline: sesión 2026-12-21: 14 series recortadas a esa fecha (mercados que ya cotizaron el día siguiente)
-2026-12-22 03:35:03,595 WARNING radar.fundamentals: perfiles: Yahoo devuelve vacío (25 seguidos); se reintenta en la próxima ejecución
-2026-12-22 03:35:03,596 INFO radar.fundamentals: perfiles: 25 consultados (25 nuevos, 0 reintentos), 0 con industria
-2026-12-22 03:36:37,835 INFO radar.luk_run: Luk: universo 838 (fuera: {'ADR(20) < 4%': 1353, 'valor negociado': 283, 'ADR extranjero': 103, 'capitalización': 19, 'fondo': 41}), líderes 120, setups 19, 0.8 s
-2026-12-22 03:40:39,053 INFO radar.luk_run: Luk: control de calidad en 6.3 s (media 40.9 valores/día)
-Sesión 2026-12-21 · régimen DESFAVORABLE · 3683 valores líquidos · temáticas CYB, LST, HCM, ITS, PHA, BIO · 30 candidatas
-Luk · modo sugerido LARGO · L1 19 · L1b 0 · universo 838 · líderes 120
-::notice title=Retrocesos Luk::Media de 40.9 valores al día en las últimas 120 sesiones.
+2026-12-23 02:48:26,196 INFO radar.prices: precios: 4763 de 4764 tickers
+2026-12-23 02:48:26,529 WARNING radar.prices: cotizaciones por lotes no disponibles (HTTP Error 401: ); se usan los metadatos del gráfico
+2026-12-23 02:56:28,289 INFO radar.prices: cotizaciones por gráfico: 2524 de 3686
+2026-12-23 02:56:28,811 INFO radar.pipeline: última sesión: 3686 valores sin ella en la serie diaria, 2524 cotizaciones, 2512 completados
+2026-12-23 02:56:28,888 INFO radar.pipeline: barras parciales descartadas: 787
+2026-12-23 02:57:25,244 INFO radar.prices: última sesión: 994 valores atrasados, 0 completados, 994 siguen atrasados
+2026-12-23 02:57:25,269 INFO radar.pipeline: última barra por mercado: AS 2026-12-22 (7/57); AX 2026-12-22 (156/157); BR 2026-12-22 (2/2); CO 2026-12-22 (7/48); DE 2026-12-22 (67/68); HE 2026-12-22 (2/41); HK 2026-12-22 (157/157); KQ 2026-12-22 (36/36); KS 2026-12-22 (118/118); L 2026-12-22 (39/99); LS 2026-12-22 (1/1); MC 2026-12-22 (6/81); MI 2026-12-22 (7/85); NS 2026-12-22 (53/84); OL 2026-12-22 (12/72); PA 2026-12-22 (19/150); ST 2026-12-22 (3/150); SW 2026-12-22 (23/150); T 2026-12-22 (168/168); TO 2026-12-22 (107/110); TW 2026-12-22 (123/123); TWO 2026-12-22 (30/30); US 2026-12-22 (2417/2742); VI 2026-12-22 (1/1); WA 2026-12-22 (1/1)
+2026-12-23 02:57:25,330 INFO radar.pipeline: sesión 2026-12-22: 14 series recortadas a esa fecha (mercados que ya cotizaron el día siguiente)
+2026-12-23 02:57:38,001 WARNING radar.fundamentals: perfiles: Yahoo devuelve vacío (25 seguidos); se reintenta en la próxima ejecución
+2026-12-23 02:57:38,001 INFO radar.fundamentals: perfiles: 25 consultados (2 nuevos, 23 reintentos), 0 con industria
+2026-12-23 02:57:38,126 WARNING radar.fundamentals: detalles OSPN: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:38,658 WARNING radar.fundamentals: detalles RPD: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:39,129 WARNING radar.fundamentals: detalles S: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:39,657 WARNING radar.fundamentals: detalles NET: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:40,126 WARNING radar.fundamentals: detalles NTSK: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:40,661 WARNING radar.fundamentals: detalles PANW: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:41,130 WARNING radar.fundamentals: detalles SAIL: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:41,672 WARNING radar.fundamentals: detalles CVLT: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:42,141 WARNING radar.fundamentals: detalles GEN: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:42,666 WARNING radar.fundamentals: detalles ZS: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:43,136 WARNING radar.fundamentals: detalles CDNA: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:43,667 WARNING radar.fundamentals: detalles DHR: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:44,135 WARNING radar.fundamentals: detalles ADPT: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:44,667 WARNING radar.fundamentals: detalles WAT: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:45,134 WARNING radar.fundamentals: detalles ICLR: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:45,784 WARNING radar.fundamentals: detalles A: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:46,253 WARNING radar.fundamentals: detalles TMO: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:46,789 WARNING radar.fundamentals: detalles IQV: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:47,257 WARNING radar.fundamentals: detalles CRL: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:47,887 WARNING radar.fundamentals: detalles AZTA: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:48,355 WARNING radar.fundamentals: detalles GDYN: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:48,880 WARNING radar.fundamentals: detalles EXLS: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:49,347 WARNING radar.fundamentals: detalles CRAI: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:49,877 WARNING radar.fundamentals: detalles HURN: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:50,366 WARNING radar.fundamentals: detalles BAH: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:50,895 WARNING radar.fundamentals: detalles EXPO: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:51,362 WARNING radar.fundamentals: detalles 064400.KS: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:51,889 WARNING radar.fundamentals: detalles BR: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:52,356 WARNING radar.fundamentals: detalles CAP.PA: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:52,934 WARNING radar.fundamentals: detalles VRSK: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:53,405 WARNING radar.fundamentals: detalles LAURUSLABS.NS: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:53,935 WARNING radar.fundamentals: detalles SAN.PA: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:54,403 WARNING radar.fundamentals: detalles BHC: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:54,935 WARNING radar.fundamentals: detalles SNY: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:55,404 WARNING radar.fundamentals: detalles PRGO: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:55,965 WARNING radar.fundamentals: detalles AMLX: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:56,433 WARNING radar.fundamentals: detalles AMRX: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:56,967 WARNING radar.fundamentals: detalles AMPH: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:57,435 WARNING radar.fundamentals: detalles 4578.T: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:57,970 WARNING radar.fundamentals: detalles 6446.TW: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:58,440 WARNING radar.fundamentals: detalles SGRY: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:58,967 WARNING radar.fundamentals: detalles HAE: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:59,435 WARNING radar.fundamentals: detalles PGNY: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:57:59,968 WARNING radar.fundamentals: detalles THC: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:00,437 WARNING radar.fundamentals: detalles IDXX: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:00,968 WARNING radar.fundamentals: detalles HNGE: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:01,437 WARNING radar.fundamentals: detalles ATRC: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:01,978 WARNING radar.fundamentals: detalles DGX: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:02,446 WARNING radar.fundamentals: detalles GKOS: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:02,975 WARNING radar.fundamentals: detalles PHIA.AS: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:03,443 WARNING radar.fundamentals: detalles TRMD: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:03,997 WARNING radar.fundamentals: detalles DHT: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:04,467 WARNING radar.fundamentals: detalles OET.OL: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:04,996 WARNING radar.fundamentals: detalles ASC: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:05,464 WARNING radar.fundamentals: detalles TNK: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:05,993 WARNING radar.fundamentals: detalles FRO: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:06,471 WARNING radar.fundamentals: detalles INSW: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:07,000 WARNING radar.fundamentals: detalles TEN: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:07,468 WARNING radar.fundamentals: detalles ORKA: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:08,035 WARNING radar.fundamentals: detalles ONC: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:08,503 WARNING radar.fundamentals: detalles VRDN: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:09,033 WARNING radar.fundamentals: detalles VCEL: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:09,501 WARNING radar.fundamentals: detalles REGN: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:10,031 WARNING radar.fundamentals: detalles ARQT: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:10,499 WARNING radar.fundamentals: detalles BIIB: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:11,031 WARNING radar.fundamentals: detalles 6160.HK: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:11,499 WARNING radar.fundamentals: detalles ARGX: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:12,030 WARNING radar.fundamentals: detalles PTGX: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:13,938 INFO radar.luk_run: Luk: universo 740 (fuera: {'ADR(20) < 4%': 1266, 'valor negociado': 237, 'ADR extranjero': 60, 'capitalización': 16, 'fondo': 41}), líderes 108, setups 28, 0.4 s
+2026-12-23 02:58:14,010 WARNING radar.fundamentals: detalles APP: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:14,610 WARNING radar.fundamentals: detalles ANET: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:15,079 WARNING radar.fundamentals: detalles AVGO: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:15,610 WARNING radar.fundamentals: detalles P: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:16,077 WARNING radar.fundamentals: detalles FFIV: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:16,604 WARNING radar.fundamentals: detalles FTNT: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:17,072 WARNING radar.fundamentals: detalles MRNA: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:17,596 WARNING radar.fundamentals: detalles OKTA: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:18,065 WARNING radar.fundamentals: detalles PLTR: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:18,592 WARNING radar.fundamentals: detalles AAON: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:19,060 WARNING radar.fundamentals: detalles ANF: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:19,596 WARNING radar.fundamentals: detalles AVAV: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:20,064 WARNING radar.fundamentals: detalles CHWY: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:20,597 WARNING radar.fundamentals: detalles KD: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:21,064 WARNING radar.fundamentals: detalles LSCC: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:21,593 WARNING radar.fundamentals: detalles QLYS: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:22,060 WARNING radar.fundamentals: detalles ALKS: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:22,591 WARNING radar.fundamentals: detalles ATEN: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:23,061 WARNING radar.fundamentals: detalles CERT: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:23,593 WARNING radar.fundamentals: detalles DXC: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:24,061 WARNING radar.fundamentals: detalles EFOR: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:24,602 WARNING radar.fundamentals: detalles ENOV: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:25,078 WARNING radar.fundamentals: detalles EXTR: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:25,611 WARNING radar.fundamentals: detalles LQDA: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:26,083 WARNING radar.fundamentals: detalles NABL: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:26,613 WARNING radar.fundamentals: detalles PI: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:27,081 WARNING radar.fundamentals: detalles QNST: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:27,608 WARNING radar.fundamentals: detalles SEI: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:28,076 WARNING radar.fundamentals: detalles TENB: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:28,603 WARNING radar.fundamentals: detalles UPBD: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:29,072 WARNING radar.fundamentals: detalles WTC.AX: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:29,602 WARNING radar.fundamentals: detalles GTLB: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:30,076 WARNING radar.fundamentals: detalles U: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:30,606 WARNING radar.fundamentals: detalles SHOP: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:31,075 WARNING radar.fundamentals: detalles RBRK: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:31,617 WARNING radar.fundamentals: detalles CRWV: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:32,085 WARNING radar.fundamentals: detalles BB: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:32,610 WARNING radar.fundamentals: detalles ADTN: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:33,080 WARNING radar.fundamentals: detalles AGLT: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:33,609 WARNING radar.fundamentals: detalles ALMR: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:34,077 WARNING radar.fundamentals: detalles AMPL: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:34,608 WARNING radar.fundamentals: detalles APPN: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:35,077 WARNING radar.fundamentals: detalles ARQQ: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:35,618 WARNING radar.fundamentals: detalles ATEX: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:36,086 WARNING radar.fundamentals: detalles ATRO: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:36,614 WARNING radar.fundamentals: detalles AVLN: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:37,082 WARNING radar.fundamentals: detalles AXGN: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:37,609 WARNING radar.fundamentals: detalles BAND: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:38,079 WARNING radar.fundamentals: detalles BBNX: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:38,607 WARNING radar.fundamentals: detalles BLZE: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:39,074 WARNING radar.fundamentals: detalles BNAI: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:39,600 WARNING radar.fundamentals: detalles CARL: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:40,069 WARNING radar.fundamentals: detalles CBIO: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:40,600 WARNING radar.fundamentals: detalles COAG: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:41,069 WARNING radar.fundamentals: detalles CRCT: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:41,600 WARNING radar.fundamentals: detalles CRTO: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:42,068 WARNING radar.fundamentals: detalles DCTH: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:42,594 WARNING radar.fundamentals: detalles DMRA: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:43,063 WARNING radar.fundamentals: detalles EDHL: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:43,588 WARNING radar.fundamentals: detalles ERAS: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:44,056 WARNING radar.fundamentals: detalles ETON: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:44,586 WARNING radar.fundamentals: detalles EVER: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:45,056 WARNING radar.fundamentals: detalles EVLV: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:45,590 WARNING radar.fundamentals: detalles FEIM: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:46,058 WARNING radar.fundamentals: detalles FOSL: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:46,588 WARNING radar.fundamentals: detalles FRHC: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:47,055 WARNING radar.fundamentals: detalles FROG: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:47,581 WARNING radar.fundamentals: detalles FSLY: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:48,057 WARNING radar.fundamentals: detalles GCT: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:48,587 WARNING radar.fundamentals: detalles IQMX: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:49,055 WARNING radar.fundamentals: detalles IRD: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:49,599 WARNING radar.fundamentals: detalles IRLA: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:50,068 WARNING radar.fundamentals: detalles IRWD: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:50,599 WARNING radar.fundamentals: detalles LFTO: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:51,067 WARNING radar.fundamentals: detalles LIFE: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:51,603 WARNING radar.fundamentals: detalles LINC: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:52,070 WARNING radar.fundamentals: detalles MAZE: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:52,608 WARNING radar.fundamentals: detalles MBX: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:53,078 WARNING radar.fundamentals: detalles MLTX: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:53,605 WARNING radar.fundamentals: detalles NAVN: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:54,074 WARNING radar.fundamentals: detalles NUAI: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:54,598 WARNING radar.fundamentals: detalles OABI: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:55,067 WARNING radar.fundamentals: detalles OBIO: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:55,638 WARNING radar.fundamentals: detalles PAYS: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:56,106 WARNING radar.fundamentals: detalles PBLS: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:56,631 WARNING radar.fundamentals: detalles PRCH: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:57,100 WARNING radar.fundamentals: detalles PRCT: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:57,629 WARNING radar.fundamentals: detalles PUBM: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:58,096 WARNING radar.fundamentals: detalles QNT: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:58,625 WARNING radar.fundamentals: detalles RCEL: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:59,094 WARNING radar.fundamentals: detalles RDWR: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:58:59,690 WARNING radar.fundamentals: detalles REAL: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:00,159 WARNING radar.fundamentals: detalles REPL: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:00,689 WARNING radar.fundamentals: detalles RLAY: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:01,159 WARNING radar.fundamentals: detalles RXST: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:01,690 WARNING radar.fundamentals: detalles SBGI: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:02,159 WARNING radar.fundamentals: detalles SENS: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:02,690 WARNING radar.fundamentals: detalles SEPN: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:03,158 WARNING radar.fundamentals: detalles SGHT: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:03,692 WARNING radar.fundamentals: detalles SILC: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:04,162 WARNING radar.fundamentals: detalles SLGL: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:04,696 WARNING radar.fundamentals: detalles SMMT: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:05,164 WARNING radar.fundamentals: detalles SRZN: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:05,720 WARNING radar.fundamentals: detalles TLS: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:06,189 WARNING radar.fundamentals: detalles TRAX: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:06,715 WARNING radar.fundamentals: detalles TSAT: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:07,185 WARNING radar.fundamentals: detalles TXG: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:07,713 WARNING radar.fundamentals: detalles ULCC: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:08,180 WARNING radar.fundamentals: detalles VNDA: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:08,707 WARNING radar.fundamentals: detalles XENE: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:09,175 WARNING radar.fundamentals: detalles ANRO: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:09,721 WARNING radar.fundamentals: detalles AVEX: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:10,195 WARNING radar.fundamentals: detalles BRBR: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:10,726 WARNING radar.fundamentals: detalles CECO: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:11,195 WARNING radar.fundamentals: detalles EVC: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:11,725 WARNING radar.fundamentals: detalles FIGS: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:12,195 WARNING radar.fundamentals: detalles GRND: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:12,727 WARNING radar.fundamentals: detalles GTN: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:13,195 WARNING radar.fundamentals: detalles HAWK: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:13,725 WARNING radar.fundamentals: detalles HLF: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:14,194 WARNING radar.fundamentals: detalles 4588.T: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:14,800 WARNING radar.fundamentals: detalles 4565.T: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:15,270 WARNING radar.fundamentals: detalles 281820.KS: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:15,801 WARNING radar.fundamentals: detalles 218410.KQ: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:16,271 WARNING radar.fundamentals: detalles 036540.KQ: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:16,865 WARNING radar.fundamentals: detalles 437730.KQ: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:17,335 WARNING radar.fundamentals: detalles 009420.KS: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:17,871 WARNING radar.fundamentals: detalles 272210.KS: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:18,340 WARNING radar.fundamentals: detalles 328130.KQ: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:18,874 WARNING radar.fundamentals: detalles 2466.TW: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:19,346 WARNING radar.fundamentals: detalles 2464.TW: Too Many Requests. Rate limited. Try after a while.
+2026-12-23 02:59:23,332 INFO radar.luk_run: Luk: control de calidad en 3.5 s (media 37.5 valores/día)
+Sesión 2026-12-22 · régimen DESFAVORABLE · 3153 valores líquidos · temáticas CYB, LST, ITS, PHA, HCM, TANK, BIO · 35 candidatas
+Luk · modo sugerido LARGO · L1 24 · L1b 1 · universo 740 · líderes 108
+::notice title=Retrocesos Luk::Media de 37.5 valores al día en las últimas 120 sesiones.

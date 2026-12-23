@@ -930,10 +930,10 @@
 "1980.T": {
 "country": "",
 "industry": "",
-"last": "2026-12-15",
+"last": "2026-12-23",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "2002.T": {
 "country": "",
@@ -1750,16 +1750,24 @@
 "3293.TWO": {
 "country": "",
 "industry": "",
-"last": "2026-12-12",
+"last": "2026-12-23",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "3317.HK": {
 "country": "China",
 "industry": "Information Technology Services",
 "name": "Shenzhen Xunce Technology Co., Ltd.",
 "sector": "Technology"
+},
+"336260.KS": {
+"country": "",
+"industry": "",
+"last": "2026-12-23",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "3374.TWO": {
 "country": "Taiwan",
@@ -1814,10 +1822,10 @@
 "3529.TWO": {
 "country": "",
 "industry": "",
-"last": "2026-12-15",
+"last": "2026-12-23",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "3532.TW": {
 "country": "Taiwan",
@@ -1842,10 +1850,10 @@
 "3549.T": {
 "country": "",
 "industry": "",
-"last": "2026-12-12",
+"last": "2026-12-23",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "3563.T": {
 "country": "Japan",
@@ -2552,10 +2560,10 @@
 "6457.T": {
 "country": "",
 "industry": "",
-"last": "2026-12-12",
+"last": "2026-12-23",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "6460.T": {
 "country": "",
@@ -3558,10 +3566,10 @@
 "9766.T": {
 "country": "",
 "industry": "",
-"last": "2026-12-15",
+"last": "2026-12-23",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "9831.T": {
 "country": "",
@@ -5168,10 +5176,10 @@
 "APTX.TO": {
 "country": "",
 "industry": "",
-"last": "2026-12-15",
+"last": "2026-12-23",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "AQN": {
 "country": "Canada",
@@ -6384,10 +6392,10 @@
 "BEP-UN.TO": {
 "country": "",
 "industry": "",
-"last": "2026-12-15",
+"last": "2026-12-23",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "BEPC": {
 "country": "United States",
@@ -6600,10 +6608,10 @@
 "BION.SW": {
 "country": "",
 "industry": "",
-"last": "2026-12-10",
+"last": "2026-12-23",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "BIP": {
 "country": "",
@@ -7638,10 +7646,10 @@
 "CBIO": {
 "country": "",
 "industry": "",
-"last": "2026-12-11",
+"last": "2026-12-23",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "CBK.DE": {
 "country": "Germany",
@@ -8764,10 +8772,10 @@
 "CPX.TO": {
 "country": "",
 "industry": "",
-"last": "2026-12-15",
+"last": "2026-12-23",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "CR": {
 "country": "United States",
@@ -9238,10 +9246,10 @@
 "CVNA": {
 "country": "",
 "industry": "",
-"last": "2026-12-15",
+"last": "2026-12-23",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "CVS": {
 "country": "United States",
@@ -10226,10 +10234,10 @@
 "EDHL": {
 "country": "",
 "industry": "",
-"last": "2026-12-11",
+"last": "2026-12-23",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "EDU": {
 "country": "China",
@@ -10966,10 +10974,10 @@
 "EVLV": {
 "country": "",
 "industry": "",
-"last": "2026-12-11",
+"last": "2026-12-23",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "EVMN": {
 "country": "",
@@ -12968,10 +12976,10 @@
 "HAWK": {
 "country": "",
 "industry": "",
-"last": "2026-11-10",
+"last": "2026-12-23",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "HAYW": {
 "country": "United States",
@@ -14739,6 +14747,14 @@
 "name": "Kaiser Aluminum Corporation",
 "sector": "Basic Materials"
 },
+"KARD": {
+"country": "",
+"industry": "",
+"last": "2026-12-23",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "KB": {
 "country": "South Korea",
 "industry": "Banks - Regional",
@@ -14904,10 +14920,10 @@
 "KINV-B.ST": {
 "country": "",
 "industry": "",
-"last": "2026-11-13",
+"last": "2026-12-23",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "KIRLOSENG.NS": {
 "country": "India",
@@ -17552,10 +17568,10 @@
 "NLST": {
 "country": "",
 "industry": "",
-"last": "2026-12-11",
+"last": "2026-12-23",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "NLY": {
 "country": "United States",
@@ -18034,10 +18050,10 @@
 "NWC.TO": {
 "country": "",
 "industry": "",
-"last": "2026-12-12",
+"last": "2026-12-23",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "NWE": {
 "country": "United States",
@@ -18922,10 +18938,10 @@
 "PBLS": {
 "country": "",
 "industry": "",
-"last": "2026-12-15",
+"last": "2026-12-23",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "PBR": {
 "country": "Brazil",
@@ -19884,10 +19900,10 @@
 "PVRINOX.NS": {
 "country": "",
 "industry": "",
-"last": "2026-12-02",
+"last": "2026-12-23",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "PWP": {
 "country": "United States",
@@ -20508,10 +20524,10 @@
 "RKFORGE.NS": {
 "country": "",
 "industry": "",
-"last": "2026-12-12",
+"last": "2026-12-23",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "RKLB": {
 "country": "United States",
@@ -24870,10 +24886,10 @@
 "VSNT": {
 "country": "",
 "industry": "",
-"last": "2026-11-16",
+"last": "2026-12-23",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "VST": {
 "country": "United States",
@@ -25568,10 +25584,10 @@
 "X.TO": {
 "country": "",
 "industry": "",
-"last": "2026-11-27",
+"last": "2026-12-23",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "XE": {
 "country": "United States",

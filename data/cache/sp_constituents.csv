@@ -908,7 +908,6 @@ AAT,American Assets Trust,Real Estate,Diversified REITs,SML
 ABCB,Ameris Bancorp,Financials,Regional Banks,SML
 ABG,Asbury Automotive Group,Consumer Discretionary,Automotive Retail,SML
 ABM,"ABM Industries, Inc.",Industrials,Environmental & Facilities Services,SML
-ABR,Arbor Realty Trust,Financials,Mortgage REITs,SML
 ACAD,Acadia Pharmaceuticals,Health Care,Pharmaceuticals,SML
 ACHC,Acadia Healthcare,Health Care,Health Care Facilities,SML
 ACIW,ACI Worldwide,Information Technology,Application Software,SML
@@ -961,6 +960,7 @@ ATEN,"A10 Networks, Inc.",Information Technology,Systems Software,SML
 ATMU,Atmus Filtration Technologies Inc.,Industrials,Industrial Machinery & Supplies & Components,SML
 AUB,"Atlantic Union Bankshares, Corp.",Financials,Regional Banks,SML
 AVA,Avista Corporation,Utilities,Multi-Utilities,SML
+AVPT,AvePoint,Information Technology,Systems Software,SML
 AWI,"Armstrong World Industries, Inc.",Industrials,Building Products,SML
 AWR,American States Water Company,Utilities,Water Utilities,SML
 AX,"Axos Financial, Inc.",Financials,Regional Banks,SML
@@ -1155,6 +1155,7 @@ HTH,Hilltop Holdings Inc.,Financials,Regional Banks,SML
 HTLD,"Heartland Express, Inc.",Industrials,Cargo Ground Transportation,SML
 HTO,H2O America,Utilities,Water Utilities,SML
 HUBG,"Hub Group, Inc.",Industrials,Air Freight & Logistics,SML
+HURN,Huron Consulting Group,Industrials,Research & Consulting Services,SML
 HWKN,"Hawkins, Inc.",Materials,Commodity Chemicals,SML
 HZO,"MarineMax, Inc.",Consumer Discretionary,Other Specialty Retail,SML
 IART,Integra Lifesciences Holdings,Health Care,Health Care Equipment,SML
@@ -1163,7 +1164,6 @@ ICHR,"Ichor Holdings, Ltd.",Information Technology,Semiconductor Materials & Equ
 ICUI,ICU Medical,Health Care,Health Care Supplies,SML
 IIPR,"Innovative Industrial Properties, Inc.",Real Estate,Industrial REITs,SML
 INDB,Independent Bank Corp.,Financials,Regional Banks,SML
-INDV,Indivior,Health Care,Pharmaceuticals,SML
 INSP,"Inspire Medical Systems, Inc.",Health Care,Health Care Equipment,SML
 INSW,"International Seaways, Inc.",Energy,Oil & Gas Storage & Transportation,SML
 INVA,"Innoviva, Inc.",Health Care,Pharmaceuticals,SML
@@ -1210,6 +1210,7 @@ LKQ,LKQ Corporation,Consumer Discretionary,Distributors,SML
 LMAT,LeMaitre Vascular,Health Care,Health Care Equipment,SML
 LNC,Lincoln Financial,Financials,Multi-line Insurance,SML
 LNN,Lindsay Corporation,Materials,Agricultural & Farm Machinery,SML
+LOAR,"Loar Holdings, Inc.",Industrials,Aerospace & Defense,SML
 LPG,Dorian LPG Ltd.,Energy,Oil & Gas Storage & Transportation,SML
 LQDA,Liquidia Corporation,Health Care,Pharmaceuticals,SML
 LQDT,"Liquidity Services, Inc.",Industrials,Diversified Support Services,SML
@@ -1218,7 +1219,6 @@ LTC,"LTC Properties, Inc.",Real Estate,Health Care REITs,SML
 LTH,"Life Time Group Holdings, Inc.",Consumer Discretionary,Leisure Facilities,SML
 LUMN,Lumen Technologies,Communication Services,Alternative Carriers,SML
 LW,Lamb Weston,Consumer Staples,Packaged Foods & Meats,SML
-LXP,Lexington Realty Trust,Real Estate,Diversified REITs,SML
 LYFT,"Lyft, Inc.",Industrials,Passenger Ground Transportation,SML
 LZ,"LegalZoom.com, Inc.",Industrials,Research & Consulting Services,SML
 LZB,"La-Z-Boy, Inc.",Consumer Discretionary,Home Furnishings,SML
@@ -1237,6 +1237,7 @@ MD,Pediatrix Medical Group,Health Care,Health Care Services,SML
 MDU,"MDU Resources Group, Inc.",Utilities,Multi-Utilities,SML
 MFP,"Midera Food Processing, Inc.",Industrials,Industrial Machinery & Supplies & Components,SML
 MGEE,"MGE Energy, Inc.",Utilities,Electric Utilities,SML
+MGRC,McGrath RentCorp,Industrials,Environmental & Facilities Services,SML
 MGY,"Magnolia Oil & Gas, Corp.",Energy,Oil & Gas Exploration & Production,SML
 MHK,Mohawk Industries,Consumer Discretionary,Home Furnishings,SML
 MHO,"M/I Homes, Inc.",Consumer Discretionary,Homebuilding,SML
@@ -1251,6 +1252,7 @@ MRP,"Millrose Properties, Inc.",Real Estate,Single-Family Residential REITs,SML
 MRTN,"Marten Transport, Ltd.",Industrials,Cargo Ground Transportation,SML
 MSEX,Middlesex Water Company,Utilities,Water Utilities,SML
 MSGK,MSG Knickerbockers Corp.,Communication Services,Movies & Entertainment,SML
+MSGR,MSG Rangers Corp.,Communication Services,Movies & Entertainment,SML
 MTCH,Match Group,Communication Services,Interactive Media & Services,SML
 MTH,Meritage Homes Corporation,Consumer Discretionary,Homebuilding,SML
 MTRN,Materion Corp.,Materials,Diversified Metals & Mining,SML
@@ -1343,7 +1345,6 @@ PZZA,Papa John's Pizza,Consumer Discretionary,Restaurants,SML
 QDEL,QuidelOrtho,Health Care,Health Care Supplies,SML
 QNST,"QuinStreet, Inc.",Communication Services,Interactive Media & Services,SML
 QTWO,"Q2 Holdings, Inc.",Information Technology,Application Software,SML
-RAMP,"LiveRamp Holdings, Inc.",Information Technology,Application Software,SML
 RAL,Ralliant Corp,Information Technology,Electronic Equipment & Instruments,SML
 RCUS,"Arcus Biosciences, Inc.",Health Care,Biotechnology,SML
 RDN,"Radian Group, Inc.",Financials,Property & Casualty Insurance,SML
@@ -1408,7 +1409,7 @@ STBA,"S&T Bancorp, Inc.",Financials,Regional Banks,SML
 STC,Stewart Information Services Corporation,Financials,Property & Casualty Insurance,SML
 STEP,StepStone Group,Financials,Asset Management & Custody Banks,SML
 STRA,"Strategic Education, Inc.",Consumer Discretionary,Education Services,SML
-SUPN,"Supernus, Inc.",Health Care,Pharmaceuticals,SML
+SUPN,"Supernus, Inc",Health Care,Pharmaceuticals,SML
 SXI,Standex International Corporation,Industrials,Industrial Machinery & Supplies & Components,SML
 SXT,Sensient Technologies,Materials,Specialty Chemicals,SML
 TALO,"Talos Energy, Inc.",Energy,Oil & Gas Exploration & Production,SML
