@@ -616,10 +616,10 @@
 "0823.HK": {
 "country": "",
 "industry": "",
-"last": "2026-12-15",
+"last": "2026-12-24",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "084370.KQ": {
 "country": "",
@@ -939,6 +939,14 @@
 "country": "",
 "industry": "",
 "last": "2026-12-12",
+"name": "",
+"sector": "",
+"tries": 1
+},
+"204270.KQ": {
+"country": "",
+"industry": "",
+"last": "2026-12-24",
 "name": "",
 "sector": "",
 "tries": 1
@@ -1429,6 +1437,14 @@
 "name": "Hanwha Systems Co., Ltd.",
 "sector": "Industrials"
 },
+"2726.HK": {
+"country": "",
+"industry": "",
+"last": "2026-12-24",
+"name": "",
+"sector": "",
+"tries": 1
+},
 "2737.T": {
 "country": "Japan",
 "industry": "Semiconductors",
@@ -1538,10 +1554,10 @@
 "3023.TW": {
 "country": "",
 "industry": "",
-"last": "2026-12-15",
+"last": "2026-12-24",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "3026.TW": {
 "country": "Taiwan",
@@ -1998,10 +2014,10 @@
 "4091.T": {
 "country": "",
 "industry": "",
-"last": "2026-12-12",
+"last": "2026-12-24",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "4099.T": {
 "country": "Japan",
@@ -4972,10 +4988,10 @@
 "ANANDRATHI.NS": {
 "country": "",
 "industry": "",
-"last": "2026-11-13",
+"last": "2026-12-24",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "ANDE": {
 "country": "United States",
@@ -8216,10 +8232,10 @@
 "CLF": {
 "country": "",
 "industry": "",
-"last": "2026-11-18",
+"last": "2026-12-24",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "CLH": {
 "country": "",
@@ -9542,10 +9558,10 @@
 "DEC.PA": {
 "country": "",
 "industry": "",
-"last": "2026-12-10",
+"last": "2026-12-24",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "DECK": {
 "country": "United States",
@@ -9860,10 +9876,10 @@
 "DOFG.OL": {
 "country": "",
 "industry": "",
-"last": "2026-12-10",
+"last": "2026-12-24",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "DOLE": {
 "country": "Ireland",
@@ -10492,10 +10508,10 @@
 "EMMN.SW": {
 "country": "",
 "industry": "",
-"last": "2026-12-10",
+"last": "2026-12-24",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "EMN": {
 "country": "United States",
@@ -10564,6 +10580,14 @@
 "industry": "Utilities - Renewable",
 "name": "Enlight Renewable Energy Ltd",
 "sector": "Utilities"
+},
+"ENO.MC": {
+"country": "",
+"industry": "",
+"last": "2026-12-24",
+"name": "",
+"sector": "",
+"tries": 1
 },
 "ENOV": {
 "country": "",
@@ -11070,10 +11094,10 @@
 "EXENS.PA": {
 "country": "",
 "industry": "",
-"last": "2026-12-10",
+"last": "2026-12-24",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "EXG": {
 "country": "",
@@ -12218,10 +12242,10 @@
 "GENI": {
 "country": "",
 "industry": "",
-"last": "2026-11-10",
+"last": "2026-12-24",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "GEO": {
 "country": "United States",
@@ -13378,10 +13402,10 @@
 "HONASA.NS": {
 "country": "",
 "industry": "",
-"last": "2026-11-19",
+"last": "2026-12-24",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "HOOD": {
 "country": "United States",
@@ -14164,10 +14188,10 @@
 "INOXINDIA.NS": {
 "country": "",
 "industry": "",
-"last": "2026-12-15",
+"last": "2026-12-24",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "INSM": {
 "country": "United States",
@@ -16444,10 +16468,10 @@
 "MH": {
 "country": "",
 "industry": "",
-"last": "2026-12-15",
+"last": "2026-12-24",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "MHD": {
 "country": "United States",
@@ -17746,10 +17770,10 @@
 "NPI.TO": {
 "country": "",
 "industry": "",
-"last": "2026-12-11",
+"last": "2026-12-24",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "NPK": {
 "country": "United States",
@@ -18482,10 +18506,10 @@
 "OOMA": {
 "country": "",
 "industry": "",
-"last": "2026-12-11",
+"last": "2026-12-24",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "OPCH": {
 "country": "United States",
@@ -19042,10 +19066,10 @@
 "PDS": {
 "country": "",
 "industry": "",
-"last": "2026-11-11",
+"last": "2026-12-24",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "PEB": {
 "country": "United States",
@@ -20712,10 +20736,10 @@
 "RPC": {
 "country": "",
 "industry": "",
-"last": "2026-12-11",
+"last": "2026-12-24",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "RPD": {
 "country": "United States",
@@ -21122,10 +21146,10 @@
 "SB": {
 "country": "",
 "industry": "",
-"last": "2026-12-09",
+"last": "2026-12-24",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "SB1NO.OL": {
 "country": "Norway",
@@ -21316,10 +21340,10 @@
 "SDRL": {
 "country": "",
 "industry": "",
-"last": "2026-11-16",
+"last": "2026-12-24",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "SDZ.SW": {
 "country": "Switzerland",
@@ -22282,10 +22306,10 @@
 "SPM.MI": {
 "country": "",
 "industry": "",
-"last": "2026-12-10",
+"last": "2026-12-24",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "SPNT": {
 "country": "Bermuda",
@@ -25354,10 +25378,10 @@
 "WN.TO": {
 "country": "",
 "industry": "",
-"last": "2026-12-15",
+"last": "2026-12-24",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "WNC": {
 "country": "United States",
@@ -25878,10 +25902,10 @@
 "ZIP": {
 "country": "",
 "industry": "",
-"last": "2026-12-11",
+"last": "2026-12-24",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "ZLAB": {
 "country": "China",

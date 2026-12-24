@@ -12,7 +12,6 @@ APD,Air Products,Materials,Industrial Gases,SPX
 ABNB,Airbnb,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",SPX
 AKAM,Akamai Technologies,Information Technology,Internet Services & Infrastructure,SPX
 ALB,Albemarle Corporation,Materials,Specialty Chemicals,SPX
-ARE,Alexandria Real Estate Equities,Real Estate,Office REITs,SPX
 ALGN,Align Technology,Health Care,Health Care Supplies,SPX
 ALLE,Allegion,Industrials,Building Products,SPX
 LNT,Alliant Energy,Utilities,Electric Utilities,SPX
@@ -96,6 +95,7 @@ CF,CF Industries,Materials,Fertilizers & Agricultural Chemicals,SPX
 CRL,Charles River Laboratories,Health Care,Life Sciences Tools & Services,SPX
 SCHW,Charles Schwab Corporation,Financials,Investment Banking & Brokerage,SPX
 CHTR,Charter Communications,Communication Services,Cable & Satellite,SPX
+LNG,Cheniere Energy,Energy,Oil & Gas Storage & Transportation,SPX
 CVX,Chevron Corporation,Energy,Integrated Oil & Gas,SPX
 CMG,Chipotle Mexican Grill,Consumer Discretionary,Restaurants,SPX
 CB,Chubb Limited,Financials,Property & Casualty Insurance,SPX
@@ -319,7 +319,6 @@ MPWR,Monolithic Power Systems,Information Technology,Semiconductors,SPX
 MNST,Monster Beverage,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,SPX
 MCO,Moody's Corporation,Financials,Financial Exchanges & Data,SPX
 MS,Morgan Stanley,Financials,Investment Banking & Brokerage,SPX
-MOS,Mosaic Company (The),Materials,Fertilizers & Agricultural Chemicals,SPX
 MSI,Motorola Solutions,Information Technology,Communications Equipment,SPX
 MSCI,MSCI,Financials,Financial Exchanges & Data,SPX
 NDAQ,"Nasdaq, Inc.",Financials,Financial Exchanges & Data,SPX
@@ -393,6 +392,7 @@ RVTY,Revvity,Health Care,Health Care Equipment,SPX
 HOOD,Robinhood Markets,Financials,Investment Banking & Brokerage,SPX
 RKT,Rocket Companies,Financials,Commercial & Residential Mortgage Finance,SPX
 ROK,Rockwell Automation,Industrials,Electrical Components & Equipment,SPX
+ROIV,Roivant Sciences,Health Care,Biotechnology,SPX
 ROL,"Rollins, Inc.",Industrials,Environmental & Facilities Services,SPX
 ROP,Roper Technologies,Information Technology,Electronic Equipment & Instruments,SPX
 ROST,Ross Stores,Consumer Discretionary,Apparel Retail,SPX
@@ -806,7 +806,6 @@ RIG,Transocean,Energy,Oil & Gas Drilling[29],MID
 RLI,RLI Corp.,Financials,Property & Casualty Insurance,MID
 RMBS,Rambus,Information Technology,Semiconductors,MID
 RNR,RenaissanceRe,Financials,Reinsurance,MID
-ROIV,Roivant Sciences,Health Care,Biotechnology,MID
 RPM,RPM International,Materials,Specialty Chemicals,MID
 RRC,Range Resources,Energy,Oil & Gas Exploration & Production,MID
 RRX,Regal Rexnord,Industrials,Electrical Components & Equipment,MID
