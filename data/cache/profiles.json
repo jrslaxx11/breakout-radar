@@ -1376,10 +1376,10 @@
 "2597.TW": {
 "country": "",
 "industry": "",
-"last": "2026-12-17",
+"last": "2026-12-25",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "2603.TW": {
 "country": "Taiwan",
@@ -2222,10 +2222,10 @@
 "489790.KS": {
 "country": "",
 "industry": "",
-"last": "2026-12-17",
+"last": "2026-12-25",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "4911.T": {
 "country": "Japan",
@@ -2750,10 +2750,10 @@
 "6806.T": {
 "country": "",
 "industry": "",
-"last": "2026-12-12",
+"last": "2026-12-25",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "6809.HK": {
 "country": "China",
@@ -4908,10 +4908,10 @@
 "AMRZ.SW": {
 "country": "",
 "industry": "",
-"last": "2026-12-12",
+"last": "2026-12-25",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "AMS.MC": {
 "country": "Spain",
@@ -5516,10 +5516,10 @@
 "ASTRAMICRO.NS": {
 "country": "",
 "industry": "",
-"last": "2026-11-17",
+"last": "2026-12-25",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "ASTS": {
 "country": "United States",
@@ -5672,10 +5672,10 @@
 "AUB.AX": {
 "country": "",
 "industry": "",
-"last": "2026-12-17",
+"last": "2026-12-25",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "AUGO": {
 "country": "United States",
@@ -9364,10 +9364,10 @@
 "CYPH": {
 "country": "",
 "industry": "",
-"last": "2026-12-11",
+"last": "2026-12-25",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "CYRX": {
 "country": "United States",
@@ -10270,10 +10270,10 @@
 "EE": {
 "country": "",
 "industry": "",
-"last": "2026-12-17",
+"last": "2026-12-25",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "EEFT": {
 "country": "United States",
@@ -10422,10 +10422,10 @@
 "ELIS.PA": {
 "country": "",
 "industry": "",
-"last": "2026-11-16",
+"last": "2026-12-25",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "ELISA.HE": {
 "country": "Finland",
@@ -10494,10 +10494,10 @@
 "EMCURE.NS": {
 "country": "",
 "industry": "",
-"last": "2026-11-30",
+"last": "2026-12-25",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "EME": {
 "country": "United States",
@@ -10654,10 +10654,10 @@
 "EOG": {
 "country": "",
 "industry": "",
-"last": "2026-11-19",
+"last": "2026-12-25",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "EOLS": {
 "country": "United States",
@@ -10878,10 +10878,10 @@
 "ESLT": {
 "country": "",
 "industry": "",
-"last": "2026-12-17",
+"last": "2026-12-25",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "ESNT": {
 "country": "Bermuda",
@@ -15376,10 +15376,10 @@
 "LCLN": {
 "country": "",
 "industry": "",
-"last": "2026-12-17",
+"last": "2026-12-25",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "LDO.MI": {
 "country": "Italy",
@@ -15456,10 +15456,10 @@
 "LFTO": {
 "country": "",
 "industry": "",
-"last": "2026-12-17",
+"last": "2026-12-25",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "LFUS": {
 "country": "United States",
@@ -20056,10 +20056,10 @@
 "QNT": {
 "country": "",
 "industry": "",
-"last": "2026-12-17",
+"last": "2026-12-25",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "QPOWER.NS": {
 "country": "",
@@ -20806,10 +20806,10 @@
 "RS": {
 "country": "",
 "industry": "",
-"last": "2026-11-18",
+"last": "2026-12-25",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "RSG": {
 "country": "United States",
@@ -21138,10 +21138,10 @@
 "SAX.DE": {
 "country": "",
 "industry": "",
-"last": "2026-12-17",
+"last": "2026-12-25",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "SB": {
 "country": "",
@@ -21372,10 +21372,10 @@
 "SECT-B.ST": {
 "country": "",
 "industry": "",
-"last": "2026-12-17",
+"last": "2026-12-25",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "SECU-B.ST": {
 "country": "Sweden",
@@ -21546,10 +21546,10 @@
 "SGMART.NS": {
 "country": "",
 "industry": "",
-"last": "2026-11-20",
+"last": "2026-12-25",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "SGML": {
 "country": "Canada",
@@ -22274,10 +22274,10 @@
 "SPCX": {
 "country": "",
 "industry": "",
-"last": "2026-12-17",
+"last": "2026-12-25",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "SPG": {
 "country": "United States",
@@ -23358,10 +23358,10 @@
 "THULE.ST": {
 "country": "",
 "industry": "",
-"last": "2026-11-03",
+"last": "2026-12-25",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "TIC": {
 "country": "United States",
@@ -23658,10 +23658,10 @@
 "TRE.MC": {
 "country": "",
 "industry": "",
-"last": "2026-12-17",
+"last": "2026-12-25",
 "name": "",
 "sector": "",
-"tries": 2
+"tries": 3
 },
 "TREE": {
 "country": "",
@@ -23778,10 +23778,10 @@
 "TRP.TO": {
 "country": "",
 "industry": "",
-"last": "2026-12-05",
+"last": "2026-12-25",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "TRS": {
 "country": "United States",
@@ -24008,10 +24008,10 @@
 "TXN": {
 "country": "",
 "industry": "",
-"last": "2026-11-12",
+"last": "2026-12-25",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "TXNM": {
 "country": "United States",
@@ -25266,10 +25266,10 @@
 "WIHL.ST": {
 "country": "",
 "industry": "",
-"last": "2026-12-17",
+"last": "2026-12-25",
 "name": "",
 "sector": "",
-"tries": 1
+"tries": 2
 },
 "WINA": {
 "country": "United States",
