@@ -1,27 +1,11 @@
-2026-12-25 02:47:38,279 INFO radar.prices: precios: 4762 de 4763 tickers
-2026-12-25 02:47:38,497 WARNING radar.prices: cotizaciones por lotes no disponibles (HTTP Error 401: ); se usan los metadatos del gráfico
-2026-12-25 02:47:47,732 INFO radar.prices: cotizaciones por gráfico: 1039 de 1039
-2026-12-25 02:47:47,912 INFO radar.pipeline: última sesión: 1039 valores sin ella en la serie diaria, 1039 cotizaciones, 374 completados
-2026-12-25 02:47:47,984 INFO radar.pipeline: barras parciales descartadas: 168
-2026-12-25 02:47:50,251 INFO radar.prices: última sesión: 49 valores atrasados, 0 completados, 49 siguen atrasados
-2026-12-25 02:47:50,286 INFO radar.pipeline: última barra por mercado: AS 2026-12-24 (57/57); AX 2026-12-24 (157/157); BR 2026-12-24 (2/2); CO 2026-12-23 (48/48); DE 2026-12-23 (67/68); HE 2026-12-23 (41/41); HK 2026-12-24 (158/158); KQ 2026-12-24 (36/36); KS 2026-12-24 (118/118); L 2026-12-24 (78/99); LS 2026-12-24 (1/1); MC 2026-12-24 (69/81); MI 2026-12-23 (85/85); NS 2026-12-24 (84/84); OL 2026-12-23 (72/72); PA 2026-12-24 (148/150); ST 2026-12-23 (150/150); SW 2026-12-23 (150/150); T 2026-12-24 (168/168); TO 2026-12-24 (106/110); TW 2026-12-24 (123/123); TWO 2026-12-24 (30/30); US 2026-12-24 (2732/2741); VI 2026-12-23 (1/1); WA 2026-12-23 (1/1)
-2026-12-25 02:47:50,393 INFO radar.pipeline: sesión 2026-12-24: 13 series recortadas a esa fecha (mercados que ya cotizaron el día siguiente)
-/home/runner/work/breakout-radar/breakout-radar/radar/metrics.py:189: RuntimeWarning: invalid value encountered in divide
-  adr_pct=float(np.mean(h[e - 19:e + 1] / l[e - 19:e + 1]) - 1),
-/home/runner/work/breakout-radar/breakout-radar/radar/metrics.py:232: RuntimeWarning: divide by zero encountered in scalar divide
-  return float(c[s] / np.min(l[s - n + 1:s + 1]) - 1)
-/home/runner/work/breakout-radar/breakout-radar/radar/metrics.py:252: RuntimeWarning: invalid value encountered in divide
-  adr = float(np.mean(h[s - 19:s + 1] / l[s - 19:s + 1]) - 1)
-2026-12-25 02:48:12,063 WARNING radar.fundamentals: perfiles: Yahoo devuelve vacío (25 seguidos); se reintenta en la próxima ejecución
-2026-12-25 02:48:12,064 INFO radar.fundamentals: perfiles: 25 consultados (0 nuevos, 25 reintentos), 0 con industria
-/home/runner/work/breakout-radar/breakout-radar/radar/metrics.py:189: RuntimeWarning: invalid value encountered in divide
-  adr_pct=float(np.mean(h[e - 19:e + 1] / l[e - 19:e + 1]) - 1),
-/home/runner/work/breakout-radar/breakout-radar/radar/metrics.py:232: RuntimeWarning: divide by zero encountered in scalar divide
-  return float(c[s] / np.min(l[s - n + 1:s + 1]) - 1)
-/home/runner/work/breakout-radar/breakout-radar/radar/metrics.py:252: RuntimeWarning: invalid value encountered in divide
-  adr = float(np.mean(h[s - 19:s + 1] / l[s - 19:s + 1]) - 1)
-2026-12-25 02:49:45,211 INFO radar.luk_run: Luk: universo 690 (fuera: {'ADR(20) < 4%': 1476, 'valor negociado': 292, 'ADR extranjero': 103, 'capitalización': 18, 'fondo': 39}), líderes 108, setups 36, 0.8 s
-2026-12-25 02:53:06,464 INFO radar.luk_run: Luk: control de calidad en 7.4 s (media 40.1 valores/día)
-Sesión 2026-12-24 · régimen MIXTO · 3656 valores líquidos · temáticas CYB, LST, ITS, TANK, SHIP, HCM, BIO · 35 candidatas
-Luk · modo sugerido LARGO · L1 35 · L1b 0 · universo 690 · líderes 108
-::notice title=Retrocesos Luk::Media de 40.1 valores al día en las últimas 120 sesiones.
+2026-12-26 02:39:01,297 INFO radar.prices: precios: 5862 de 5863 tickers
+2026-12-26 02:39:02,204 INFO radar.universe: universo EE. UU.: 2659 líquidos de 5863 cotizados
+2026-12-26 02:45:17,632 INFO radar.prices: precios: 4753 de 4754 tickers
+2026-12-26 02:45:17,939 WARNING radar.prices: cotizaciones por lotes no disponibles (HTTP Error 401: ); se usan los metadatos del gráfico
+2026-12-26 02:59:02,947 INFO radar.prices: cotizaciones por gráfico: 2517 de 4570
+2026-12-26 02:59:02,968 INFO radar.pipeline: última sesión: 4570 valores sin ella en la serie diaria, 2517 cotizaciones, 0 completados
+2026-12-26 02:59:04,749 INFO radar.prices: última sesión: 18 valores atrasados, 0 completados, 18 siguen atrasados
+2026-12-26 02:59:04,776 INFO radar.pipeline: última barra por mercado: AS 2026-12-24 (57/57); AX 2026-12-24 (157/157); BR 2026-12-24 (2/2); CO 2026-12-23 (48/48); DE 2026-12-23 (67/68); HE 2026-12-23 (41/41); HK 2026-12-24 (158/158); KQ 2026-12-24 (36/36); KS 2026-12-24 (118/118); L 2026-12-24 (91/99); LS 2026-12-24 (1/1); MC 2026-12-24 (81/81); MI 2026-12-23 (85/85); NS 2026-12-24 (84/84); OL 2026-12-23 (72/72); PA 2026-12-24 (150/150); ST 2026-12-23 (150/150); SW 2026-12-23 (150/150); T 2026-12-25 (168/168); TO 2026-12-24 (109/110); TW 2026-12-24 (123/123); TWO 2026-12-24 (30/30); US 2026-12-24 (2724/2732); VI 2026-12-23 (1/1); WA 2026-12-23 (1/1)
+2026-12-26 02:59:04,860 INFO radar.pipeline: sesión 2026-12-24: 175 series recortadas a esa fecha (mercados que ya cotizaron el día siguiente)
+2026-12-26 02:59:04,861 INFO radar.pipeline: La sesión 2026-12-24 ya está procesada; nada que hacer.
+Sesión 2026-12-24 ya procesada: no hay datos nuevos que publicar.

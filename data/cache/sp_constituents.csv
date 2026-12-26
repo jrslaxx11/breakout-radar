@@ -722,6 +722,7 @@ LOPE,Grand Canyon Education,Consumer Discretionary,Education Services,MID
 LPX,Louisiana-Pacific,Industrials,Building Products,MID
 LSCC,Lattice Semiconductor,Information Technology,Semiconductors,MID
 LSTR,Landstar System,Industrials,Cargo Ground Transportation,MID
+LTH,"Life Time, Inc.",Consumer Discretionary,Leisure Facilities,MID
 M,Macy's,Consumer Discretionary,Broadline Retail,MID
 MANH,Manhattan Associates,Information Technology,Application Software,MID
 MAT,Mattel,Consumer Discretionary,Leisure Products,MID
@@ -846,6 +847,7 @@ SUI,Sun Communities,Real Estate,Single-Family Residential REITs,MID
 SWX,Southwest Gas Corp,Utilities,Gas Utilities,MID
 SYNA,Synaptics,Information Technology,Semiconductors,MID
 TEX,Terex,Industrials,Construction Machinery & Heavy Transportation Equipment,MID
+TGTX,TG Therapeutics,Health Care,Biotechnology,MID
 THC,Tenet Health,Health Care,Health Care Facilities,MID
 THG,Hanover Insurance,Financials,Property & Casualty Insurance,MID
 THO,Thor Industries,Consumer Discretionary,Leisure Products,MID
@@ -886,7 +888,6 @@ WCC,WESCO International,Industrials,Trading Companies & Distributors,MID
 WEX,WEX Inc.,Financials,Transaction & Payment Processing Services,MID
 WFRD,Weatherford International,Energy,Oil & Gas Equipment & Services,MID
 WH,Wyndham Hotels & Resorts,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",MID
-WHR,Whirlpool Corporation,Consumer Discretionary,Household Appliances,MID
 WING,Wingstop,Consumer Discretionary,Restaurants,MID
 WLK,Westlake Corporation,Materials,Specialty Chemicals,MID
 WMG,Warner Music Group,Communication Services,Movies & Entertainment,MID
@@ -1216,7 +1217,6 @@ LQDA,Liquidia Corporation,Health Care,Pharmaceuticals,SML
 LQDT,"Liquidity Services, Inc.",Industrials,Diversified Support Services,SML
 LRN,"Stride, Inc.",Consumer Discretionary,Education Services,SML
 LTC,"LTC Properties, Inc.",Real Estate,Health Care REITs,SML
-LTH,"Life Time Group Holdings, Inc.",Consumer Discretionary,Leisure Facilities,SML
 LUMN,Lumen Technologies,Communication Services,Alternative Carriers,SML
 LW,Lamb Weston,Consumer Staples,Packaged Foods & Meats,SML
 LYFT,"Lyft, Inc.",Industrials,Passenger Ground Transportation,SML
@@ -1419,7 +1419,6 @@ TDW,"Tidewater, Inc.",Energy,Oil & Gas Equipment & Services,SML
 TENB,"Tenable, Inc.",Information Technology,Application Software,SML
 TFIN,"Triumph Bancorp, Inc.",Financials,Regional Banks,SML
 TFX,Teleflex,Health Care,Health Care Equipment,SML
-TGTX,"TG Therapeutics, Inc.",Health Care,Biotechnology,SML
 THRM,Gentherm Incorporated,Consumer Discretionary,Automotive Parts & Equipment,SML
 TILE,"Interface, Inc.",Industrials,Office Services & Supplies,SML
 TMDX,"TransMedics Group, Inc.",Health Care,Health Care Equipment,SML
